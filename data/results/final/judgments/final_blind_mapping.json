@@ -1,0 +1,246 @@
+{
+ "fv3-01": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-02": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-03": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-04": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-05": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-06": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-07": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-08": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-09": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-10": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-11": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-12": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-13": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-14": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-15": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-16": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-17": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-18": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-19": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-20": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-21": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-22": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-23": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-24": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-25": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-26": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-27": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-28": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-29": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-30": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-31": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-32": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-33": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-34": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-35": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-36": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-37": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-38": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-39": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-40": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-41": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-42": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-43": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-44": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-45": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-46": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-47": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-48": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-49": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-50": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-51": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-52": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-53": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-54": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-55": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-56": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-57": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-58": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-60": {
+  "A": "base",
+  "B": "sft"
+ },
+ "fv3-61": {
+  "A": "sft",
+  "B": "base"
+ },
+ "fv3-62": {
+  "A": "sft",
+  "B": "base"
+ }
+}

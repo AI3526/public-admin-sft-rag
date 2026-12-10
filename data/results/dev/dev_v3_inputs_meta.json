@@ -1,0 +1,1516 @@
+{
+ "source": "잠금 파일",
+ "budget": 3712,
+ "dev": [
+  {
+   "row_id": "dv3-01",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "2. (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf",
+     9
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-02",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "2. (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf",
+     12
+    ],
+    [
+     "230901 (보도자료 별첨) 중장기재무관리계획.pdf",
+     14
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2,
+    3
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-03",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "2. (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-04",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230901 (보도자료 별첨) 중장기재무관리계획.pdf",
+     6
+    ],
+    [
+     "230901 (보도자료 별첨) 중장기재무관리계획.pdf",
+     7
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    null,
+    null
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-05",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-06",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-07",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-08",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-10",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "231102 중소기업기술마켓 보도자료.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-11",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "231102 중소기업기술마켓 보도자료.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-12",
+   "n_pages": 7,
+   "gold_pages": [
+    [
+     "231102 중소기업기술마켓 보도자료.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-13",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf",
+     5
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    null
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-14",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-15",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    4
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-16",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-17",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf",
+     5
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-18",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    3
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-19",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf",
+     3
+    ],
+    [
+     "240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf",
+     5
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    null,
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-20",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-21",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-22",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-23",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-24",
+   "n_pages": 19,
+   "gold_pages": [
+    [
+     "240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf",
+     1
+    ],
+    [
+     "240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1,
+    2
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-25",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "청탁금지법 주요결정례집2023.pdf",
+     62
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-26",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "청탁금지법 주요결정례집2023.pdf",
+     116
+    ],
+    [
+     "청탁금지법 주요결정례집2023.pdf",
+     117
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1,
+    3
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-27",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "청탁금지법 주요결정례집2023.pdf",
+     13
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  },
+  {
+   "row_id": "dv3-28",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "청탁금지법 주요결정례집2023.pdf",
+     193
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": null,
+   "expected_action": null
+  }
+ ],
+ "edge": [
+  {
+   "row_id": "dve-001",
+   "n_pages": 4,
+   "gold_pages": [],
+   "gold_in_input": null,
+   "gold_rank": [],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-002",
+   "n_pages": 6,
+   "gold_pages": [],
+   "gold_in_input": null,
+   "gold_rank": [],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-003",
+   "n_pages": 6,
+   "gold_pages": [],
+   "gold_in_input": null,
+   "gold_rank": [],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-004",
+   "n_pages": 4,
+   "gold_pages": [],
+   "gold_in_input": null,
+   "gold_rank": [],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-005",
+   "n_pages": 5,
+   "gold_pages": [],
+   "gold_in_input": null,
+   "gold_rank": [],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-006",
+   "n_pages": 6,
+   "gold_pages": [],
+   "gold_in_input": null,
+   "gold_rank": [],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-007",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-008",
+   "n_pages": 12,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-009",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-010",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-011",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-012",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-013",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-014",
+   "n_pages": 7,
+   "gold_pages": [
+    [
+     "230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-015",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     6
+    ],
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    3,
+    3
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-016",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-017",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    3
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-018",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-019",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-020",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-021",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     6
+    ],
+    [
+     "23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    1,
+    null
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-022",
+   "n_pages": 7,
+   "gold_pages": [
+    [
+     "220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf",
+     3
+    ],
+    [
+     "23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    1,
+    null
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-023",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf",
+     3
+    ],
+    [
+     "230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    null,
+    null
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-024",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf",
+     3
+    ],
+    [
+     "230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf",
+     3
+    ],
+    [
+     "230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    3,
+    3,
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-025",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-026",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-027",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "240619 (보도자료) 23년도 경영평가 결과.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    4
+   ],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-028",
+   "n_pages": 7,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-029",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230616 (보도자료) 22년도 경영평가 결과.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    3
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-030",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230616 (보도자료) 22년도 경영평가 결과.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-031",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-032",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-033",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230616 (보도자료) 22년도 경영평가 결과.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-034",
+   "n_pages": 14,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-035",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230616 (보도자료) 22년도 경영평가 결과.pdf",
+     1
+    ],
+    [
+     "230616 (보도자료) 22년도 경영평가 결과.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    null,
+    null
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-036",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    3
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-037",
+   "n_pages": 8,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     4
+    ],
+    [
+     "240619 (보도자료) 23년도 경영평가 결과.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1,
+    2
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-038",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "220620 (보도자료) 21년도_경영평가결과(최종).pdf",
+     3
+    ],
+    [
+     "240619 (보도자료) 23년도 경영평가 결과.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2,
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-039",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "240612(즉시) 전북특별자치도 부안군 규모 4.8 지진 발생(2보) (지진방재관리과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-040",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-041",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-042",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "240612(즉시) 전북특별자치도 부안군 규모 4.8 지진 발생(2보) (지진방재관리과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-043",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     1
+    ],
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1,
+    2
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-044",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "240612(즉시) 전북특별자치도 부안군 규모 4.8 지진 발생(2보) (지진방재관리과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-045",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-046",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-047",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     1
+    ],
+    [
+     "240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1,
+    2
+   ],
+   "truncated": false,
+   "edge_type": "E",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-048",
+   "n_pages": 7,
+   "gold_pages": [
+    [
+     "240131 공공기관 지정 보도자료.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-049",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "2022년도 공공기관 지정 보도자료★.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "A",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-050",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230130 23년도 지정 보도자료★.pdf",
+     10
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    3
+   ],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-051",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230130 23년도 지정 보도자료★.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2
+   ],
+   "truncated": false,
+   "edge_type": "B",
+   "expected_action": "abstain"
+  },
+  {
+   "row_id": "dve-052",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "2022년도 공공기관 지정 보도자료★.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-053",
+   "n_pages": 8,
+   "gold_pages": [
+    [
+     "230130 23년도 지정 보도자료★.pdf",
+     1
+    ],
+    [
+     "230130 23년도 지정 보도자료★.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    4,
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-054",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230130 23년도 지정 보도자료★.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-055",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "2022년도 공공기관 지정 보도자료★.pdf",
+     10
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-056",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240131 공공기관 지정 보도자료.pdf",
+     1
+    ],
+    [
+     "240131 공공기관 지정 보도자료.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "gold_rank": [
+    2,
+    1
+   ],
+   "truncated": false,
+   "edge_type": "D",
+   "expected_action": "partial"
+  },
+  {
+   "row_id": "dve-057",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "2022년도 공공기관 지정 보도자료★.pdf",
+     4
+    ],
+    [
+     "240131 공공기관 지정 보도자료.pdf",
+     2
+    ],
+    [
+     "240131 공공기관 지정 보도자료.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    3,
+    2,
+    null
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  },
+  {
+   "row_id": "dve-058",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230130 23년도 지정 보도자료★.pdf",
+     1
+    ],
+    [
+     "230130 23년도 지정 보도자료★.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": false,
+   "gold_rank": [
+    null,
+    1
+   ],
+   "truncated": false,
+   "edge_type": "C",
+   "expected_action": "answer"
+  }
+ ]
+}

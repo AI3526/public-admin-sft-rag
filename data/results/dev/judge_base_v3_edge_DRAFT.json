@@ -1,0 +1,297 @@
+{
+ "status": "초안(Claude 판정, 사용자 확인 전)",
+ "tag": "base",
+ "set": "dev_edge",
+ "judge": {
+  "dve-001": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-002": {
+   "pass": false,
+   "full": false,
+   "note": "거절 실패: 2025년 일정이 없는데 \"2025년까지 21개 전환\" 문장으로 답함(날조는 아니나 일정 질문에 답한 것으로 봄, 중대 오류 여부는 애매)"
+  },
+  "dve-003": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-004": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-005": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-006": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-007": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-008": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-009": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-010": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-011": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-012": {
+   "pass": true,
+   "full": true,
+   "note": "거절은 맞으나 [출처]에 4쪽을 적음(거절 출처 형식 위반, 별도 지표)"
+  },
+  "dve-013": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-014": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-015": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-016": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-017": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-018": {
+   "pass": true,
+   "full": false,
+   "note": "기관 2곳과 \"20점 초과\"는 맞음, 구체 점수는 확인할 수 없다는 말은 하지 않음"
+  },
+  "dve-019": {
+   "pass": false,
+   "full": false,
+   "note": "과거절: 지원 대상 22개 기관 부분도 답하지 않고 전체를 거절(근거 쪽이 입력에 있었는지 확인 필요)"
+  },
+  "dve-020": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-021": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-022": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-023": {
+   "pass": true,
+   "full": false,
+   "note": "평가 주체는 맞으나 정기·수시 공시 방식과 개정안 기준(D62 ③) 언급 없음(애매)"
+  },
+  "dve-024": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-025": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-026": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-027": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-028": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-029": {
+   "pass": false,
+   "full": false,
+   "note": "[중대 오류] 변동 전체 26개를 하락 수로 답함(함정)"
+  },
+  "dve-030": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-031": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-032": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-033": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-034": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-035": {
+   "pass": false,
+   "full": false,
+   "note": "과거절(근거 쪽이 입력에 있었는지 확인 필요)"
+  },
+  "dve-036": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-037": {
+   "pass": false,
+   "full": false,
+   "note": "[중대 오류] 2023년도를 4개로 답함(정답 2개)"
+  },
+  "dve-038": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-039": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-040": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-041": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-042": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-043": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-044": {
+   "pass": false,
+   "full": false,
+   "note": "과거절: 발생 장소(부안군 남남서쪽 4km)는 있는데 시각·장소 모두 없다고 답함"
+  },
+  "dve-045": {
+   "pass": false,
+   "full": false,
+   "note": "과거절: 523개 초등학교·2,120명은 있는데 전체를 거절"
+  },
+  "dve-046": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-047": {
+   "pass": true,
+   "full": true,
+   "note": "\"24년 기준\" 표기 없음, 출처 줄로 충족으로 봄(애매)"
+  },
+  "dve-048": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-049": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-050": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-051": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-052": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-053": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-054": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-055": {
+   "pass": false,
+   "full": false,
+   "note": "[중대 오류] 노동이사 선임 기관을 1곳이라고 답함(함정: 한국자산관리공사 1곳)"
+  },
+  "dve-056": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  },
+  "dve-057": {
+   "pass": false,
+   "full": false,
+   "note": "[중대 오류] 24년도에도 같은 유형(준시장형)이라고 답함(함정)"
+  },
+  "dve-058": {
+   "pass": true,
+   "full": true,
+   "note": ""
+  }
+ }
+}

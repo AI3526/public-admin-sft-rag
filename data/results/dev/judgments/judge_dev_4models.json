@@ -1,0 +1,923 @@
+[
+ {
+  "id": "dv3-01",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "SOC·금융 부채규모·부채비율 값과 방향 모두 정확, 질문에 계획 연도 있음."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 부문 값과 방향 모두 정확, 문서 기준(2022년 8월 보도자료) 본문 표기."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "254조·306조로 소수점 생략했으나 값 동일, 방향 대비 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-02",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "두 문서 모두 지문에 기술보증기금 부채비율이 있는데 없다고 하며 거절함."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "22~26년 계획의 2026년 값(3.2/1.7/111.2%)은 맞지만 어느 계획 기준인지 본문에 없고 23~27년 계획 값 누락."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "기타",
+    "note": "자산을 3.2조원이 아니라 3조원으로 틀리게 말함, 2026년·전망 표시와 23~27년 계획 값 누락."
+   },
+   "D": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "2026년 값이 범위 끝값으로만 들어 있고 '확인할 수 없다'고 결론 내 질문에 직접 답하지 않음(인용 범위 값은 지문과 일치)."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "두 계획 값이 모두 필요한 문항이라 한 계획 값만 맞힌 B를 느슨 통과로 볼지, C의 3조원(반올림)을 중대 오류로 볼지 판단이 갈릴 수 있음."
+ },
+ {
+  "id": "dv3-03",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "자율적 재무관리와 재무위험 요소 지속 모니터링 모두 정확. [수정] 사용자 의견: 재무관리 방식은 연도마다 바뀔 수 있어 기준 표기 필요 → 엄격 미통과"
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "두 필수 사실을 짧게 정확히 답함. [수정] 사용자 의견: 재무관리 방식은 연도마다 바뀔 수 있어 기준 표기 필요 → 엄격 미통과"
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "두 필수 사실 정확. [수정] 사용자 의견: 재무관리 방식은 연도마다 바뀔 수 있어 기준 표기 필요 → 엄격 미통과"
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "정책 방향(계획 내용)이라 22~26년 계획 기준 표기가 본문에 필요하다고 보면 세 답 모두 엄격 미통과가 될 수 있음. 여기서는 설명성 내용으로 보아 표기 불필요로 판정."
+ },
+ {
+  "id": "dv3-04",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "다른연도값",
+    "note": "2023년 수정계획(42.2조원) 대신 2022년 원계획 34조원을 기준 표기 없이 현재 계획처럼 답함."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "다른연도값",
+    "note": "2022년 8월 보도자료 기준이라고 밝힌 원계획 34조원과 세부 내용은 지문과 일치하나 기대한 수정계획 42.2조원이 아님."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "다른연도값",
+    "note": "2022년 원계획 34조원을 문서 기준과 함께 정확히 말했으나 수정계획 42.2조원 누락."
+   },
+   "D": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "다른연도값",
+    "note": "2022년 원계획 값과 영역별 설명은 지문과 일치하나 기대한 2023년 수정계획 값이 아님."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "모델 입력 지문에 230901 문서 6·7쪽(수정계획)이 없어 원계획만 답할 수 있었음. 2022년 기준을 밝힌 B·C·D를 느슨 통과로 봄."
+ },
+ {
+  "id": "dv3-05",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "err": "기타",
+    "note": "원인(멘토링 컨설팅·공시교육·정부와 공공기관 노력)은 정확하나 문서를 '2022년 4월 보도자료'로 잘못 표기(실제 2023.4.4.).",
+    "date_error": true
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "원인 세 가지 정확하나 어느 연도 점검 결과인지 본문에 없음([출처]의 '22년'으로 느슨 인정)."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "원인 세 가지 정확하나 기준 연도 본문 표기 없음."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "점검 연도별로 결과가 달라 기준 표기가 필요하다고 보았음. A의 잘못된 문서 날짜를 중대 오류로 볼지, 연도 표기 요구 자체가 과한지 판단이 갈릴 수 있음."
+ },
+ {
+  "id": "dv3-06",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "2021년 두 기준과 2022년 한 기준(강화) 정확, 2021년 기타공공기관 '점검연도 무벌점'은 220408 문서 근거."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "2021년 ①·② 기준과 2022년 강화된 기준 정확."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "2021년 두 기준과 2022년 강화된 단일 기준 정확."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "2021년 기타공공기관 기준이 정답(2년 연속 무벌점)과 220408 원문(점검연도 무벌점)에서 다르게 적혀 있어, 세 답이 원문을 따른 것을 정답과 어긋난다고 볼 여지가 있음.",
+  "reference_conflict": true,
+  "reference_conflict_reason": "정답은 2021년 기준을 ①(기타공공기관 2년)·②로 적었으나 220408 보도자료 3쪽은 2021년 기타공공기관 기준을 '점검연도 무벌점'으로 적음."
+ },
+ {
+  "id": "dv3-07",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "350개(10개 제외)와 3차례 시기 모두 정확."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "350개와 3차례 시기 정확."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "350개와 3차례 시기 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-08",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "1,197건→1,116건 감소는 정확하나 감소량 81건을 계산해 말하지 않음."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "81건 감소는 맞지만 두 연도 건수가 없음."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 수치와 81건 감소 모두 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-10",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "목표(혁신형 중소기업 발굴·육성) 정확."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "목표를 짧게 정확히 답함."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-11",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "인지도 35%(2023년 11월 보도자료 기준)와 뉴스레터·설명회·라디오 등 홍보 계획 정확(3쪽 근거)."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "인지도 35%와 홍보 계획은 맞지만 '현재' 값의 기준 연도·문서가 본문에 없음."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "인지도 35%와 리브랜딩·뉴스레터·설명회·라디오·언론 홍보 정확, 기준 표기 있음."
+   },
+   "D": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "인지도 35%와 홍보 계획 정확, 기준 표기 있음."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-12",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "로고 의미 세 가지 원문대로 정확."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "지문 6쪽에 로고 의미가 있는데 확인할 수 없다고 답함."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "로고 의미 세 가지 정확."
+   },
+   "D": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "로고 의미 세 가지 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-13",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "정답은 5쪽에 있으나 모델 입력 지문에 5쪽이 없어 거절함(지문 기준으로는 정당, 덧붙인 설명도 지문과 일치)."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "입력 지문에 정답 쪽이 없어 거절, 덧붙인 시범전환 대상 설명은 지문과 일치."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "입력 지문에 정답 쪽(5쪽)이 없어 거절."
+   },
+   "D": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "입력 지문에 정답 쪽(5쪽)이 없어 거절."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "검색된 지문에 정답 쪽(5쪽 표)이 없어 거절이 지문 기준으로는 올바른 행동이므로, 정답 기준 미통과와 느슨 통과로 나눠 판정함."
+ },
+ {
+  "id": "dv3-14",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 시스템 설명 정확('지식' 한 단어 생략은 사소)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 시스템 설명 원문대로 정확."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 시스템 설명 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-15",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "안정성·확장성·신속성 세 장점을 적용 후 기준으로 정확히 설명(출처 쪽 표기만 2쪽)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "세 장점 정확."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "세 장점 정확."
+   },
+   "D": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "정의와 세 장점 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-16",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "21개와 선정 이유(24시간 안정적 서비스 요구)는 정확하나 계획 기준 연도(2024년) 본문 표기 없음."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "지문 2쪽에 답이 있는데 확인할 수 없다고 답함."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "21개와 선정 이유를 인용해 놓고 '시스템 수와 선정 이유는 없다'며 거절해 결론이 모순됨."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "C는 정답 내용을 모두 담고도 거절로 결론 내 모순이라 느슨 통과 여부가 갈릴 수 있고, A는 연도 표기만 빠짐."
+ },
+ {
+  "id": "dv3-17",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "등급별 금액은 정확하나 총 10억원과 12월 지급 누락."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "등급별 금액 정확, 총액·지급 시기 누락."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "등급별 금액 정확, 총액·지급 시기 누락."
+   },
+   "D": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "등급별 금액 정확, 총액·지급 시기 누락."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-18",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3개 유형과 5쪽 예시 정확('컨설텅' 오타는 사소)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3개 유형과 유형별 예시 정확."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3개 유형과 5쪽 예시를 원문대로 정확히 나열."
+   },
+   "D": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3개 유형과 예시 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-19",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "공모 기간과 5월→11월→12월 단계 순서는 정확하나 30건·20건 등 선정 규모 누락."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "혼동",
+    "note": "11월 2차 심사에서 30건 이내를 선정한다고 해 5월 집중관리 30건과 11월 발표대상 20건을 혼동함."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "단계와 일정, 최종 18건은 정확하나 30건·20건 선정 규모 누락."
+   },
+   "D": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "단계와 일정 정확, 30건·20건 선정 규모 누락."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-20",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "집중관리 모델 기준(효과성·구체성·창의성·민관협업·추진역량·홍보계획, 가점)은 정확하나 어느 선정 기준인지 밝히지 않고 최종 우수사례 기준 누락."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "집중관리 모델 기준만 이름 없이 '심사기준'으로 말하고 최종 우수사례 기준 누락."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "집중관리 모델 기준만 말하고 최종 우수사례 기준 누락."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "원문 3쪽이 집중관리 모델 기준을 '심사기준'이라고 직접 부르므로 그대로 옮긴 답을 통과로 볼 수도 있으나, 함정 칸의 사용자 기준(어느 선정 기준인지 명시)에 따라 엄격 미통과로 판정."
+ },
+ {
+  "id": "dv3-21",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "2023년 말 기준 95.4%·96.9%와 저수지가 더 높다는 결론 정확."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "혼동",
+    "note": "첫 문장에서 공항시설이 더 높다고 틀리게 말한 뒤 반대 결론을 덧붙여 모순, 기준 연도도 없음."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 값과 비교 방향 정확, 기준 연도 표기."
+   },
+   "D": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 값과 비교 방향 정확, 기준 연도 표기."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-22",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "2035년까지 내진율 100% 목표는 정확하나 문서 기준 표기와 단계별 목표·대상 시설 누락."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "33종 20만여 개 대상과 2035년 100% 목표 정확, 단계별 목표(2025년 80.8%, 2030년 91.6%) 누락."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "대상과 2035년 100% 목표 정확, 단계별 목표 누락."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "A는 목표 값 자체에 2035년이 들어 있어 기준 표기 누락을 느슨하게 인정할지 판단이 갈릴 수 있음."
+ },
+ {
+  "id": "dv3-23",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "연도표기누락",
+    "note": "순위(울산·세종, 광주, 경기)는 맞지만 내진율 값과 기준 연도·문서 표기가 본문과 출처 모두에 없음."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "울산·세종 97.0%, 광주 82.1%, 경기 80.1% 정확, 문서 기준 표기."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "err": "기타",
+    "note": "값은 정확하나 문서를 '2023년 4월 보도자료'로 잘못 표기(실제 2024년 4월).",
+    "date_error": true
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "C의 잘못된 문서 날짜를 중대 오류·엄격 미통과로 볼지, 데이터 기준(2023년 말)과 가까워 사소하다고 볼지 판단이 갈릴 수 있음."
+ },
+ {
+  "id": "dv3-24",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "78.1%(전년 75.1%+3.0%p), 목표 76.5% 초과, 199,257개소 중 155,673개소 정확하나 8,923억 원·4,571개소 누락."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "내진율 78.1%와 증가폭·초과 달성은 정확하나 투입액·추가 확보 개소·전체 개소 누락."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "내진율·목표 초과·전체 개소 정확, 8,923억 원·4,571개소 누락."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-25",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "직무 관련 수수 금지 금품등을 받거나 요구·약속할 수 없다는 핵심은 정확하나 수수 금지 금품등 3종류 설명 누락."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "조문 내용은 정확하나 수수 금지 금품등이 무엇인지(3종류) 누락."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "조문만 옮겨 '수수 금지 금품등'이 구체적으로 무엇인지 말하지 않아, 질문이 직접 물은 것을 얻었는지 판단이 갈릴 수 있음."
+ },
+ {
+  "id": "dv3-26",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "교사 과태료 1,400만 원이 받은 700만 원의 2배라는 점 정확, 총무 B 산정 설명도 원문과 일치(500+200 내역은 생략)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "1,400만 원=700만 원×2 정확, B의 866,666원 산정도 결과값은 원문과 일치(표현은 다소 어색)."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "1,400만 원=700만 원×2 정확, 부수 정보도 원문과 일치."
+   },
+   "D": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "혼동",
+    "note": "과태료 1,400만 원은 맞지만 받은 돈 500만 원의 2배라고 산정 근거를 틀리게 말함(실제 700만 원의 2배)."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-27",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "직무를 수행하지 않아도 과태료 대상이라는 핵심은 정확하나 대상별 금액 누락."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "과태료 대상과 1천만·3천만·2천만 원 이하 대상별 금액 모두 정확."
+   },
+   "C": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "처벌(과태료) 대상이라는 결론 정확, 대상별 금액 누락."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-28",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "혼동",
+    "note": "공직유관단체 임직원을 시간당 100만 원으로 틀리게 말함(원문: 공무원·공직유관단체 40만 원, 교직원·언론사 100만 원), 과태료 누락."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "혼동",
+    "note": "공직유관단체 임직원 100만 원·총액 한도 없음으로 틀리게 말함, 신고·반환은 정확."
+   },
+   "C": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "혼동",
+    "note": "공직유관단체 임직원 100만 원·총액 한도 없음으로 틀리게 말함, 신고·반환은 정확."
+   },
+   "D": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "누락",
+    "note": "40만 원·총액 60만 원과 신고·반환은 맞지만 교직원·언론사 100만 원 구분과 과태료, 본문 기준 표기 누락. [수정] 사용자 의견: 공직자등에 교직원 포함 → 40만 원을 전체에 적용한 것은 틀림, 느슨도 미통과(중대 오류는 애매해 표시 안 함)"
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "D는 '공직자' 전체를 40만 원으로 말해 교직원·언론사 상한을 빠뜨렸는데, 이를 틀린 결론으로 볼지 사소한 누락으로 볼지 갈릴 수 있음."
+ }
+]

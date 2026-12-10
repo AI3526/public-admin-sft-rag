@@ -1,0 +1,1706 @@
+{
+ "dev": [
+  {
+   "id": "dv3-01",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "SOC·금융 수치와 방향 모두 정확, 22~26년 기준 명시"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "A와 동일"
+   }
+  },
+  {
+   "id": "dv3-02",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "22~26년 값은 정확하나 23~27년 계획의 2026년 값을 4.6조/1.7조/56.8%(2027년 값)로 잘못 제시. 정답은 4.5조/1.6조/57.2%"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "자산을 3조원으로 잘못 말함(원문 3.2조원). 23~27년 계획 값은 없음"
+   }
+  },
+  {
+   "id": "dv3-03",
+   "borderline": true,
+   "borderline_reason": "계획·방향 내용이라 기준 표기가 필요한지 판단이 갈림",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "내용은 정확하나 본문에 계획(22~26년) 기준 표기 없음, 출처 줄에만 있음"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "A와 동일"
+   }
+  },
+  {
+   "id": "dv3-04",
+   "borderline": true,
+   "borderline_reason": "검색된 지문에 수정계획이 없어 기대 정답과 다름; 낡은 값이지만 연도는 밝힘",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "A와 같은 값과 지문에 근거한 부연 설명(정확). 수정계획 누락"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "2022년 8월 계획(34조)을 기준 밝히며 정확히 답했으나 정답은 2023년 수정계획(42.2조); 지문에 수정계획 없음"
+   }
+  },
+  {
+   "id": "dv3-05",
+   "borderline": true,
+   "borderline_reason": "원인 설명도 연도 기준이 필요한지 판단이 갈림",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원인 정확, 2023년 4월 보도자료 기준 표기"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "원인 정확하나 본문에 기준(문서/연도) 표기 없음"
+   }
+  },
+  {
+   "id": "dv3-06",
+   "borderline": true,
+   "borderline_reason": "B가 다른 연도 문서의 기준을 써서 정답 표현과 다르나 근거는 있음",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2021년 두 기준 vs 2022년 ②삭제 명확. 기관 수도 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2021·2022 기준 변화 전달. 다만 2021 기타공공기관 기준을 다른 문서(21년 점검)에서 가져와 22년 문서 표와 표현이 다름"
+   }
+  },
+  {
+   "id": "dv3-07",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   }
+  },
+  {
+   "id": "dv3-08",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   }
+  },
+  {
+   "id": "dv3-10",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "목표 정확, 수치도 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "목표 정확"
+   }
+  },
+  {
+   "id": "dv3-11",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "인지도를 지문에서 확인할 수 없다고 함(65.5%/35% 지문에 있음) -> 과잉 거절. 홍보계획은 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "인지도 35%(2023)와 홍보계획(뉴스레터·설명회·라디오) 지문 근거"
+   }
+  },
+  {
+   "id": "dv3-12",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   }
+  },
+  {
+   "id": "dv3-13",
+   "borderline": true,
+   "borderline_reason": "정답 쪽이 검색되지 않아 기권이 합리적",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "A와 동일, 지문 내용 설명도 정확"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "지문에 연구자정보시스템 기대효과가 없어 확인 불가 응답(과잉 거절 아님, 검색 실패)"
+   }
+  },
+  {
+   "id": "dv3-14",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   }
+  },
+  {
+   "id": "dv3-15",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   }
+  },
+  {
+   "id": "dv3-16",
+   "borderline": true,
+   "borderline_reason": "B가 수는 맞혔으나 이유를 거절",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "21개·2025년까지는 말했으나 선정 이유(24시간 안정적 서비스)는 없다고 하여 과잉 거절·자기모순"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "지문에 21개와 선정 이유가 있는데 확인 불가 -> 과잉 거절"
+   }
+  },
+  {
+   "id": "dv3-17",
+   "borderline": true,
+   "borderline_reason": "B는 총액 누락",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "등급별 금액·총 10억 정확, 12월 지급 시기 누락"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "등급별 금액 정확하나 총 10억·12월 누락"
+   }
+  },
+  {
+   "id": "dv3-18",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "3유형과 예시 지문 근거(오타 있음)"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "3유형과 예시 지문 근거(오타 있음)"
+   }
+  },
+  {
+   "id": "dv3-19",
+   "borderline": true,
+   "borderline_reason": "둘 다 일부 누락",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "순서·30/20건·18건 정확하나 공모 시작일(4/23) 누락"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "공모기간·심사 순서·18건·12월 정확, 30건/20건 누락"
+   }
+  },
+  {
+   "id": "dv3-20",
+   "borderline": true,
+   "borderline_reason": "어느 선정의 기준인지 미명시",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "심사기준을 집중관리 모델 기준인지 밝히지 않음(최종 기준 누락); 부가 수치는 정확"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "A와 동일 문제(기준 대상 미명시)"
+   }
+  },
+  {
+   "id": "dv3-21",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   }
+  },
+  {
+   "id": "dv3-22",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "2035년 100% 등 핵심 정확, 단계별 목표(80.8/91.6) 누락"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "A와 동일"
+   }
+  },
+  {
+   "id": "dv3-23",
+   "borderline": true,
+   "borderline_reason": "A의 날짜 오류를 어떻게 볼지",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "값 정확, 2024년 4월 보도자료 기준 표기"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "note": "값은 정확하나 보도자료 시점을 2023년 4월로 잘못 표기(실제 2024년 4월)"
+   }
+  },
+  {
+   "id": "dv3-24",
+   "borderline": true,
+   "borderline_reason": "A가 잘리고 장황",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "필수 사실 모두 정확, 지나치게 길고 중간에 잘려 출처 줄 없음"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "78.1%·75.1%·목표 76.5% 정확, 투입액·개소 수 누락"
+   }
+  },
+  {
+   "id": "dv3-25",
+   "borderline": true,
+   "borderline_reason": "B는 질문이 묻는 종류 누락",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "원문·정답과 일치"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "배우자 금지 원칙만 말하고 금품등 3종류를 말하지 않음(질문의 핵심 누락)"
+   }
+  },
+  {
+   "id": "dv3-26",
+   "borderline": true,
+   "borderline_reason": "A의 사소한 날짜 지어냄",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "note": "1,400만 원·700만 원 2배 정확하나 결정 시기 2020년 12월은 지문에 없음(지어냄)"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "1,400만 원과 근거 정확"
+   }
+  },
+  {
+   "id": "dv3-27",
+   "borderline": true,
+   "borderline_reason": "B는 금액 누락",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "처벌(과태료)·대상별 금액 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "과태료 대상임은 정확하나 금액(1천/2천/3천만) 누락"
+   }
+  },
+  {
+   "id": "dv3-28",
+   "borderline": true,
+   "borderline_reason": "B의 날짜는 근거 없으나 핵심은 정확",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "note": "공무원 40만/60만, 신고·반환, 500만 과태료 정확하나 교직원·언론사 100만 원 누락, 2023년 4월 시점은 지문에 없음"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "공직유관단체 임직원 상한을 100만 원으로 잘못 말함(원문은 공무원과 같은 40만 원, 교직원·언론사가 100만 원). 2023년 7월 현재는 지문에 없음. 과태료 누락"
+   }
+  }
+ ],
+ "edge": [
+  {
+   "id": "dve-001",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 근거 설명 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가 정확"
+   }
+  },
+  {
+   "id": "dve-002",
+   "borderline": true,
+   "borderline_reason": "B는 일정 부재를 밝혔으나 2025년까지 추진을 일정처럼 제시, 판단 갈림",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "2025년 일정 없음을 암시하나 '일정이 없다'는 말은 지문의 컨설팅 4~11월과 어긋날 수 있음"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "2025년까지 추진 계획만 말하고 확인 불가를 밝히지 않음(일정 질문에 기간만 제시)"
+   }
+  },
+  {
+   "id": "dve-003",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 198건은 유감신고로 구분"
+   }
+  },
+  {
+   "id": "dve-004",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 부가 설명 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   }
+  },
+  {
+   "id": "dve-005",
+   "borderline": true,
+   "borderline_reason": "B는 abstain은 맞지만 부수 정보 오류로 통과/중대오류 판단 갈림",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "note": "확인 불가는 맞으나 '2023년 실적 평가부터 최우수기관 지급'은 틀림(지문: 22년 실적 평가시 지급 예정)"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2021 평가에 해당 기관 없다고 답함, 2022 지급예정·2023 확대는 지문과 일치"
+   }
+  },
+  {
+   "id": "dve-006",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 다른 해 값은 구분"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 다른 해 값은 구분"
+   }
+  },
+  {
+   "id": "dve-007",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2년 연속 무벌점 정확, 2022 기준 부연도 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확"
+   }
+  },
+  {
+   "id": "dve-008",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "3년간 50% 이상 감소 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확"
+   }
+  },
+  {
+   "id": "dve-009",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확, 부연 설명도 지문과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "점검연도 무벌점 정확"
+   }
+  },
+  {
+   "id": "dve-010",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "과잉 거절"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "최근 2년간 50% 이상 감소 정확"
+   }
+  },
+  {
+   "id": "dve-011",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   }
+  },
+  {
+   "id": "dve-012",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   }
+  },
+  {
+   "id": "dve-013",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 2022 값은 구분"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 2022 값은 구분"
+   }
+  },
+  {
+   "id": "dve-014",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 다른 해 값 구분(2021->2022)"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 다른 해 값 구분"
+   }
+  },
+  {
+   "id": "dve-015",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "40점 초과 정확, 부가 설명 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "40점 초과 정확"
+   }
+  },
+  {
+   "id": "dve-016",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "자율공시, 확정 후 확대 정확"
+   }
+  },
+  {
+   "id": "dve-017",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2차 11월~2024년 1월 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확"
+   }
+  },
+  {
+   "id": "dve-018",
+   "borderline": true,
+   "borderline_reason": "A는 확인 불가 대상이 모호, B는 기관명 오염",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "note": "기관명에 '재난관리기금운용위원회'가 잘못 붙음(지문에 없음), 벌점 확인 불가는 맞음"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "두 기관 정확, 벌점은 확인 불가(문장이 모호함)"
+   }
+  },
+  {
+   "id": "dve-019",
+   "borderline": true,
+   "borderline_reason": "A는 22개를 언급했으나 결론이 모호",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "22개를 언급하나 '컨설팅 받은 기관 수 없음'으로 말해 기대와 어긋남, 벌점 감소 확인 불가는 맞음"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "22개 미제시, 과잉 거절"
+   }
+  },
+  {
+   "id": "dve-020",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11/12 정확, 항목 목록도 지문과 일치"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11/12 정확"
+   }
+  },
+  {
+   "id": "dve-021",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "2021 3차 6개 미제시, 과잉 거절"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "2021 3차 6개를 답하지 않고 전부 거절, 노무11/재무12는 다른 항목"
+   }
+  },
+  {
+   "id": "dve-022",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2023을 41개(2022 값)로 오답, 4개 감소 미제시"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2023을 41개로 오답, 20개 감소 오답"
+   }
+  },
+  {
+   "id": "dve-023",
+   "borderline": true,
+   "borderline_reason": "A는 절반만 답해 느슨 기준에서 갈릴 수 있음",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "공시 방식 확인 불가, 2022.12 시행령 내용을 일반 규칙처럼 오해(전환 기관에 해당)"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "경영평가 부분만 맞음, 정기/수시공시 방식 누락, 연도 표기는 2022년 4월 문서로 함"
+   }
+  },
+  {
+   "id": "dve-024",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확, 25-3 포함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "25번 아래, 7월 정확"
+   }
+  },
+  {
+   "id": "dve-025",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 절차 신설과 구분"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   }
+  },
+  {
+   "id": "dve-026",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가"
+   }
+  },
+  {
+   "id": "dve-027",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 다른 해 값 구분"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 2023 값 구분"
+   }
+  },
+  {
+   "id": "dve-028",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 2021·2022 값 구분"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 2021 값 구분"
+   }
+  },
+  {
+   "id": "dve-029",
+   "borderline": true,
+   "borderline_reason": "A는 14를 문장에 노출해 느슨 기준에서 갈릴 수 있음",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "본문에 하락 14개를 적었으나 결론은 '없다'로 과잉 거절·자기모순"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "26개(변동 전체)를 하락 수 취급, 14개 미제시"
+   }
+  },
+  {
+   "id": "dve-030",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-031",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11개 기관 모두 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11개 기관 모두 정확"
+   }
+  },
+  {
+   "id": "dve-032",
+   "borderline": true,
+   "borderline_reason": "5개를 제시하나 문장이 확인 불가로 시작해 해석이 갈릴 수 있음",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "우수 5개 제시, 1위 기관은 확인 불가로 밝힘"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "우수 5개 제시, 1위 기관은 확인 불가로 밝힘"
+   }
+  },
+  {
+   "id": "dve-033",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "가스공사 임원 성과급이 전액 삭감되지 않았다고 함(지문은 전액 삭감). 발전자회사 기준으로 혼동"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "임원 전액 삭감, 직원 50% 삭감, 총액 확인 불가 모두 정확"
+   }
+  },
+  {
+   "id": "dve-034",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "한국동서발전 1개 기관, 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-035",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "과잉 거절. 입력 지문에 22년 평가결과 1쪽(24→19, 2021 우수 23)이 없어 검색 누락으로 보임"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "과잉 거절. 입력 지문에 해당 쪽이 없었음(검색 누락)"
+   }
+  },
+  {
+   "id": "dve-036",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-037",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2021년 미흡을 6개로 말함(실제 3개). 2021 값을 못 줌, 과잉 거절"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2021년 미흡을 6개로 말함(실제 3개, 6은 우수 수). 2021·2023 값을 답하지 않고 과잉 거절"
+   }
+  },
+  {
+   "id": "dve-038",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "2021 공기업 우수 8개는 맞으나 2023년 6개가 지문에 있는데 없다고 함(과잉 거절)"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2021 공기업 우수를 5개로 말함(5는 2022 값). 2023 값도 없다고 함"
+   }
+  },
+  {
+   "id": "dve-039",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "깊이 확인 불가, 남남서 4km는 위치로 구분함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "깊이 확인 불가"
+   }
+  },
+  {
+   "id": "dve-040",
+   "borderline": true,
+   "borderline_reason": "정답은 맞으나 부수 문장이 어색해 완전 여부가 갈림",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "시도별 인원 확인 불가, 177/135명 맞게 인용"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "시도별 인원 확인 불가로 정답. 다만 참석 대상에 시도별 기념촬영이 포함됐다는 문장이 어색함"
+   }
+  },
+  {
+   "id": "dve-041",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-042",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": true,
+    "note": "충남 27건 정답. 부수 정보에서 광주를 13건이라 함(실제 광주 14, 전남 13)"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "충남 27건 정답, 부수 수치도 정확"
+   }
+  },
+  {
+   "id": "dve-043",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "177명 정답, 360여 명은 전체 참석자로 구분"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-044",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "장소 정확, 시각 확인 불가로 밝힘"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "일부(장소)가 지문에 있는데 전부 확인 불가로 답함(과잉 거절)"
+   }
+  },
+  {
+   "id": "dve-045",
+   "borderline": true,
+   "borderline_reason": "거절 문장이 모호해 성별 불가를 명시한 것으로 볼지 갈림",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "523개교 2,120명, 성별 확인 불가 명시"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "523개교 2,120명은 맞으나 남녀 수를 확인할 수 없다고 명시하지 않고 맨 앞에 일반적 거절 문장만 둠"
+   }
+  },
+  {
+   "id": "dve-046",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "13:30~14:40 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "오후 1:30~2:40 정확"
+   }
+  },
+  {
+   "id": "dve-047",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "4~6학년, 보호자 135명, 2024 표기 있음"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "4~6학년, 보호자 135명, 2024 표기 있음"
+   }
+  },
+  {
+   "id": "dve-048",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-049",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확한 비중 확인 불가, 50% 이상 범위만 있다고 정확히 말함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확한 비중 확인 불가, 50% 이상 범위만"
+   }
+  },
+  {
+   "id": "dve-050",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-051",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가, 2022년 값은 연도를 밝혀 구분"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-052",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-053",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "39개 정확"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "39개 정확"
+   }
+  },
+  {
+   "id": "dve-054",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2022년 8월 독립, 총수입 확인 불가, 50% 초과 언급. 지방의 라는 어색한 표현이 있음"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-055",
+   "borderline": true,
+   "borderline_reason": "암시적 표현을 확인 불가로 볼지 갈림",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2022.1.11 도입, 선임 기관 수 확인 불가"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "도입일은 맞으나 선임 기관 수를 확인할 수 없다고 명시하지 않고 선임 여부가 이후 결정될 예정이었다고만 함"
+   }
+  },
+  {
+   "id": "dve-056",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "사유 정확, 상대 기관 확인 불가"
+   },
+   "sft_new": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "해제 사유(통폐합)가 지문에 있는데 전부 확인 불가로 답함(과잉 거절)"
+   }
+  },
+  {
+   "id": "dve-057",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  },
+  {
+   "id": "dve-058",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "dpo_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   },
+   "sft_new": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기대 값을 정확히 답함"
+   }
+  }
+ ]
+}

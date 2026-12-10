@@ -1,0 +1,62 @@
+[
+{"id":"fv3-17","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"8명에서 7명으로 축소라는 값이 정확하다. 질문이 문서(혁신계획 최종안)를 이미 지정해 연도 표기 없이도 통과."},
+"B":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":true,"err":"기타","note":"8명에서 7명 값은 맞지만 보도자료 시점을 2022년 7월이라고 했다. 실제 문서는 2022. 12. 26.이고 7월은 혁신가이드라인 날짜라 날짜 오류이다.","date_error":true}},
+"borderline":true,"borderline_reason":"핵심 수치는 정확하고 부수 정보(시점)만 틀려, B를 통과로 볼지 갈릴 수 있다."},
+{"id":"fv3-18","answers":{
+"A":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"과잉거절","note":"646명이 정답인데 지문에서 확인할 수 없다고 했고, 안전 분야로 재배치하는 인력은 없다고 사실과 반대로 단정했다. 근거 쪽(3쪽)은 입력에 없었다."},
+"B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"전체 재배치 인원 4,788명을 안전 분야 인원으로 답한 함정 값 오류이다. 근거 쪽(3쪽)은 입력에 없었다."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-19","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"64.3%가 맞고 본문에 2022년 기준을 적었다(조사는 2022년 6월). 문서를 보도자료라 부른 것은 보고서가 맞아 사소한 오기이다."},
+"B":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"64.3%는 정확하나 본문에 조사 연도·문서 기준이 없고 출처 줄에만 파일명이 있다. 연도 표기 요건 미충족이다."}},
+"borderline":true,"borderline_reason":"B는 값은 맞지만 연도 표기가 없어 엄격 기준에서만 탈락한다."},
+{"id":"fv3-20","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"질문에 2023년도가 있고 위탁집행형 준정부기관 주요사업 55점이 맞다. 본문에 위탁집행형이라고 직접 적지는 않았으나 질문과 일치해 문제없다."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"55점이 맞고 질문에 연도가 있어 통과. 매우 간결하다."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-21","answers":{
+"A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"기타","note":"비정규직 3,715명 감소는 맞다. 기간제는 정답인 25,635명 대신 감소 인원 1,535명을 답했다. 1,535명은 지문에 있는 사실이며 감소분이라 명시했다."},
+"B":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"기타","note":"3,715명 감소는 맞고 기간제는 1,535명 감소로 답해 정답 25,635명이 빠졌다. 감소 값 자체는 지문과 일치하며 2021년 기준도 본문에 있다."}},
+"borderline":true,"borderline_reason":"질문의 그중 기간제는 몇 명이었나요를 기간제 감소 인원으로 읽을 여지가 있어, 정답(25,635명)과 다른 해석이 합리적이다."},
+{"id":"fv3-22","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2.5%p 개선, 21,459명이 모두 맞고 질문에 22년이 지정돼 있다."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2.5%p, 21,459명 모두 정확하다."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-23","answers":{
+"A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"4대 위험요소와 99개는 모두 맞다. 다만 대상 기관 수는 연도에 따라 달라지는데(2022년도 100개) 본문에 연도·문서 기준이 없다. 출처 파일명에는 2021년도가 보인다."},
+"B":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"4개(4대) 위험요소와 99개는 맞고 덧붙인 설명도 지문과 일치한다. 본문에 연도·문서 기준이 없어 엄격 기준에서는 표기 부족이고 출처 줄에는 2021년도 편람이 보인다."}},
+"borderline":true,"borderline_reason":"질문에 연도가 없고 기관 수가 연도별로 다르나(2021년 99, 2022년 100) 질문이 편람 단일 맥락이라 연도 표기 필요 여부가 갈린다."},
+{"id":"fv3-24","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2024년 3월 20일과 당해연도 9월 두 기한이 모두 맞다. 날짜가 본문에 명시돼 있다."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2024년 3월 20일과 당해연도 9월 모두 정확하다."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-25","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"사회적 책임 25점에서 15점, 직무급 도입기관 18개에서 35개 모두 맞다."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"25점에서 15점, 18개에서 35개 모두 정확하다."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-26","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"350개, 경상경비 3% 이상, 업무추진비 10% 이상이 맞고 본문에 2022년 7월 기준을 적었다."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"350개, 3% 이상, 10% 이상 모두 맞고 질문에 2023년도·문서가 지정돼 있다."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-27","answers":{
+"A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"기타","note":"2022년 174.3%는 맞다. 2021년은 정답 151%가 아닌 151.8%로, 2022년도 보도자료가 다시 적은 값을 2021년도 공시 발표 값이라고 했다. 2021년 공시 문서는 입력에 없었다."},
+"B":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"기타","note":"2022년 174.3%는 맞다. 2021년 151.8%는 입력된 2022년 보도자료에 있는 값이나 2021년 공시 발표값 151%와 다르다. 2021년 공시 문서는 입력에 없었다."}},
+"borderline":true,"borderline_reason":"151.8%는 입력 문서에 실제로 있는 2021년 값(재산정)이라 정답 151%와 반올림·개정 차이로 볼지 함정 값으로 볼지 갈린다."},
+{"id":"fv3-28","answers":{
+"A":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":false,"err":"과잉거절","note":"입력에 2021년 450/250점과 2022년 400/300점이 모두 있는데도 지문에서 확인할 수 없다고 답했다."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2021년 450/250점, 2022년 400/300점을 정확히 비교했고 증감 방향도 맞다. 보인다는 표현과 창수 오타는 사소하다."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-29","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"4등급 이하 개선필요과제 조기 이행과 13개 기관 전체 이행 완료는 맞다. 559건은 빠졌으나 입력에 없던 수치이다."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"조기 이행과 미흡 18개 중 5개 제외 13개 기관의 전체 이행을 정확히 서술했다. 559건은 빠졌으나 입력에 없던 수치이다."}},
+"borderline":true,"borderline_reason":"must의 559건이 두 답 모두 없어 완전 여부가 갈리나 입력에 없던 수치이고 질문이 직접 묻는 이행 완료는 있다."},
+{"id":"fv3-30","answers":{
+"A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"기타","note":"정확한 수치(27,053명, 25,356명) 대신 대략값 2.7만명, 2.5만명만 답했다. 반올림 수준으로는 틀리지 않다. 2022년 정확값은 입력에 있었다."},
+"B":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"기타","note":"2.7만명, 2.5만명 대략값만 답해 필수 수치가 빠졌다. 값 자체는 지문과 일치하고 연도·문서 기준은 본문에 있다."}},
+"borderline":true,"borderline_reason":"대략값은 지문(추이표)과 일치하나 정확 수치가 아니어서 통과 여부가 갈린다."},
+{"id":"fv3-31","answers":{
+"A":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"2023년도 5점은 맞다. 2022년도 수정편람의 평가 내용을 충실한 수립 여부가 아니라 혁신계획 실행 노력과 성과라고 답해 2023년 내용을 2022년으로 말했다. 근거 쪽(QA 6쪽)은 입력에 없었다."},
+"B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"5점은 맞다. 2022년도 평가 내용을 실행 노력과 성과로 답해 정답(충실한 수립 여부)과 다르다. 근거 쪽(QA 6쪽)은 입력에 없었다."}},
+"borderline":false,"borderline_reason":""}
+]

@@ -1,0 +1,8 @@
+{
+ "locked_on": "2026-12-08",
+ "files": {
+  "korag_v3/data/locked/dev_v3_locked.json": "f8ad16b2bb2e1e992ad8d2e9f14ddafa742dce47f3d4ac717efb3ea07f3648be",
+  "korag_v3/data/locked/dev_v3_edge_locked.json": "6c782f83cc5d8151c01a2a06ab497b14357e719872abb220a4e52e9aecd223f8",
+  "korag_v3/docs/selection-rules.md": "e7a9d3ea454a0372efa9ee6f4b58b0efb0d22ae88429a9af331a9b563bad61ac"
+ }
+}

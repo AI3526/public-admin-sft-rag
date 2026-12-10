@@ -1,0 +1,14 @@
+[project]
+name = "kant-student-fastapi"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi==0.163.2",
+    "uvicorn==0.54.0",
+    "httpx==0.28.1",
+    "python-dotenv==1.2.4",
+    "kant-rag-pipeline",
+]
+
+[tool.uv.sources]
+kant-rag-pipeline = { path = "../rag-pipeline", editable = true }

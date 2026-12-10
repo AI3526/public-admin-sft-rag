@@ -1,0 +1,66 @@
+[
+ {"id":"fv3-01","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"2021년 40명, 전년 대비 11.1% 감소는 맞지만 '5명 감소'가 빠져 있다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2021년, 40명, 5명(11.1%) 감소 모두 정확하다."}},
+  "borderline":true,"borderline_reason":"A는 11.1% 감소는 말했지만 must에 있는 5명 감소가 빠졌다. 질문('얼마나 줄었나')에는 답했다고 볼 수 있어 통과 여부가 갈릴 수 있다."},
+ {"id":"fv3-02","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"의료인력·시설물 안전요원 등 필수인력 증원(6,500명)과 정규직 전환(1,300명)으로 원문과 일치한다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"필수인력 증원과 정규직 전환을 정확히 답했다(수치 생략은 must 아님)."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-03","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2021년, 33.8% 감소(651억→431억), 고등학교 무상교육 영향 모두 정확하다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2021년 33.8% 감소와 고등학교 무상교육 이유를 정확히 답했다."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-04","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"5,370명, 22.5%로 맞다(질문에 2022년이 있어 표기 불필요)."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년 남성 5,370명, 전체 23,892명 중 22.5%로 정확하다."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-05","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"경영실적평가 반영, 경영진 책임 강화·안전문화 정착을 답했고 덧붙인 공개·공시 내용도 원문과 맞다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"경영실적평가 반영과 그 목적을 정확히 답했다."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-06","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"정부위원 4명(소속 부처 포함), 민간위원 32명 이내, 단장 기재부 2차관 모두 정확하다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"정부위원 4명, 민간위원 32명 이내, 단장 기재부 2차관이 정확하다."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-07","answers":{
+  "A":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":false,"err":"과잉거절","note":"정답 기관명이 있는 보도자료 5쪽은 입력에 없었고, 모델은 확인할 수 없다고 답했다. 입력 기준으론 합리적이나 기준상 과잉 거절이다."},
+  "B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":false,"err":"과잉거절","note":"A와 같이 확인할 수 없다고 답했다. 필요한 쪽(5쪽)이 입력에 없었다."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-08","answers":{
+  "A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":true,"err":"기타","note":"기타공공기관 41개는 2021년도 값이고 정답(2022년도 42개)과 다르다. 본문에 연도 표기도 없다. 필요한 2022년 문서 쪽은 입력에 없었고, 출처 파일명에 2021년이 보여 느슨하게만 인정."},
+  "B":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"기타","note":"2021년도 심사로 명시하고 41개를 답했다. 입력 기준으로는 정확하나 정답(2022년도 42개)과 다르다."}},
+  "borderline":true,"borderline_reason":"질문에 연도가 없고 정답은 2022년 문서(입력에 없음)인데, 모델은 입력에 있던 2021년 값을 답했다. B는 2021년이라고 밝혀 통과 여부가 갈릴 수 있다."},
+ {"id":"fv3-09","answers":{
+  "A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":true,"err":"기타","note":"5등급 설명은 맞지만 '2021년도 기준'이라고 잘못 밝혔다. 이 설명은 2022년도 심사 체계 문서에 있다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"조직 없음·전문가 없음, 참여 매우 부진, 현장 안전활동 많이 부족 모두 정확하다."}},
+  "borderline":true,"borderline_reason":"A는 핵심 설명은 맞지만 연도 표기가 틀렸다. 이를 중대 오류로 볼지가 갈릴 수 있다."},
+ {"id":"fv3-10","answers":{
+  "A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"1% 이상으로 정확하나 본문에 기준 문서·연도 표기가 없다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2021년 9월 보도자료 기준으로 1% 이상(법정 2%보다 엄격)을 정확히 답했다."}},
+  "borderline":true,"borderline_reason":"A는 값은 맞지만 제도 기준값에 문서·연도 표기가 본문에 없다. 표기가 필요한 질문인지 판단이 갈릴 수 있다."},
+ {"id":"fv3-11","answers":{
+  "A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"안전책임경영 리더십 전문교육과정, 98개를 맞게 답했으나 본문에 기준 문서·연도 표기가 없고 대상이 '기관장'임이 불분명하다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2021년 9월 보도자료 기준 98개 기관장, 안전책임경영 리더십 전문교육과정을 정확히 답했다."}},
+  "borderline":true,"borderline_reason":"A는 핵심은 맞지만 기준 표기가 없다. 제도·수치에 본문 표기가 꼭 필요한지 판단이 갈릴 수 있다."},
+ {"id":"fv3-12","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년도 수정안에서 공기업 재무성과 배점이 10점에서 20점으로 확대되었다는 내용이 정확하다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"10점에서 20점으로 확대로 정확하다(질문에 2022년도 수정안이 있어 표기 불필요)."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-13","answers":{
+  "A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"안전 및 재난관리 2점, 친환경·탄소중립 1.5점으로 정확하다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"두 지표로 나누었고 각각 2점과 1.5점으로 정확하다."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-14","answers":{
+  "A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"통보받은 날부터 7일 이내로 정확하나 원문을 그대로 옮겼고 본문에 기준 문서(편람·연도) 표기가 없다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2021년도 편람 기준으로 통보받은 날부터 7일 이내라고 정확히 답했다."}},
+  "borderline":true,"borderline_reason":"A는 값은 맞지만 기준 표기가 본문에 없다. 절차 기한에 표기가 필요한지 판단이 갈릴 수 있다."},
+ {"id":"fv3-15","answers":{
+  "A":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"'약 19만명 증가'는 다른 쪽의 10년 증가분(25만→44만)을 혼동한 틀린 값이다. 정답은 5년간 11.5만명 증가."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년 보도자료 기준 2017년 5월 33.4만명에서 2022년 5월 44.9만명으로 11.5만명 증가로 정확하다."}},
+  "borderline":false,"borderline_reason":""},
+ {"id":"fv3-16","answers":{
+  "A":{"pass_strict":false,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"3월말 완료, 전년보다 한 달 이상 앞당김은 맞지만 문장이 의문형으로 끝나고 본문에 기준(문서·연도) 표기가 없다."},
+  "B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2023년 2월 보도자료 기준 3월 말 완료, 전년(5월 종료)보다 한 달 이상 앞당김으로 정확하다."}},
+  "borderline":true,"borderline_reason":"A는 핵심은 맞지만 기준 표기가 없고 어미가 어색하다. 느슨하게 통과로 볼 수 있다."}
+]

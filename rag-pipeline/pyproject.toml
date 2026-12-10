@@ -1,0 +1,22 @@
+[project]
+name = "kant-rag-pipeline"
+version = "0.1.0"
+description = "데이터셋을 바꿔도 유지되는 RAG 뼈대(어댑터, 조각내기, 검색기, 검색 평가, 실험 기록)"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28",
+    "langchain-core>=0.3",
+]
+
+[project.optional-dependencies]
+finance = ["pandas", "pyarrow"]   # 금융 기초 어댑터(parquet)에만 필요. 서비스·KoRAG 실험에는 필요 없다
+dense = ["sentence-transformers", "torch", "numpy"]   # 임베딩(KURE) 검색기용. GPU용 torch는 실행 명령의 --index 옵션으로 받는다(README)
+langfuse = ["langfuse>=3"]   # Langfuse 기록용
+tokenizer = ["tokenizers", "huggingface_hub"]   # 정확한 토큰 세기(HFTokenizerCounter)용
+
+[tool.setuptools.packages.find]
+include = ["rag*"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

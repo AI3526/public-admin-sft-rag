@@ -1,0 +1,939 @@
+{
+ "budget": 3712,
+ "items": [
+  {
+   "row_id": "fv3-01",
+   "id": "FA-001",
+   "kind": "single",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-02",
+   "id": "FA-002",
+   "kind": "single",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-03",
+   "id": "FA-003",
+   "kind": "single",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-04",
+   "id": "FA-005",
+   "kind": "single",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     9
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-05",
+   "id": "FA-007",
+   "kind": "single",
+   "n_pages": 10,
+   "gold_pages": [
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     26
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-06",
+   "id": "FA-009",
+   "kind": "single",
+   "n_pages": 9,
+   "gold_pages": [
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     18
+    ],
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     18
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-07",
+   "id": "FA-010",
+   "kind": "single",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     5
+    ],
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     5
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-08",
+   "id": "FA-013",
+   "kind": "single",
+   "n_pages": 8,
+   "gold_pages": [
+    [
+     "230119 (보도자료) 100개 공공기관 안전관리등급 심사 착수.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-09",
+   "id": "FA-014",
+   "kind": "single",
+   "n_pages": 8,
+   "gold_pages": [
+    [
+     "230119 (보도자료) 100개 공공기관 안전관리등급 심사 착수.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-10",
+   "id": "FA-015",
+   "kind": "single",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "★★(보도자료) 공공기관 안전관리 개선실적 점검 결과(최종).pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-11",
+   "id": "FA-016",
+   "kind": "single",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "★★(보도자료) 공공기관 안전관리 개선실적 점검 결과(최종).pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-12",
+   "id": "FB-003",
+   "kind": "single",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "221005 QA_경영평가편람 수정_최종.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-13",
+   "id": "FB-004",
+   "kind": "single",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "221005 QA_경영평가편람 수정_최종.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-14",
+   "id": "FA-008",
+   "kind": "single",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     26
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-15",
+   "id": "FB-006",
+   "kind": "single",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "220729 보도자료_최종.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-16",
+   "id": "FB-008",
+   "kind": "single",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230203 보도자료 ★.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-17",
+   "id": "FB-009",
+   "kind": "single",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "보도자료.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-18",
+   "id": "FB-010",
+   "kind": "single",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "보도자료.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-19",
+   "id": "FB-012",
+   "kind": "single",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "공공기관 정책 인식도 조사 결과 보고서.pdf",
+     17
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-20",
+   "id": "FB-014",
+   "kind": "single",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "2023년도 공공기관 경영평가편람.pdf",
+     21
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-21",
+   "id": "FA-017",
+   "kind": "same_doc_far",
+   "n_pages": 8,
+   "gold_pages": [
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     2
+    ],
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     7
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-22",
+   "id": "FA-018",
+   "kind": "same_doc_far",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     2
+    ],
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     5
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-23",
+   "id": "FA-019",
+   "kind": "same_doc_far",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     8
+    ],
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     13
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-24",
+   "id": "FB-017",
+   "kind": "same_doc_far",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "2023년도 공공기관 경영평가편람.pdf",
+     13
+    ],
+    [
+     "2023년도 공공기관 경영평가편람.pdf",
+     72
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-25",
+   "id": "FB-018",
+   "kind": "same_doc_far",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "221005 QA_경영평가편람 수정_최종.pdf",
+     4
+    ],
+    [
+     "221005 QA_경영평가편람 수정_최종.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-26",
+   "id": "FB-019",
+   "kind": "same_doc_far",
+   "n_pages": 14,
+   "gold_pages": [
+    [
+     "220729 보도자료_최종.pdf",
+     1
+    ],
+    [
+     "220729 보도자료_최종.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-27",
+   "id": "FA-020",
+   "kind": "cross_doc",
+   "n_pages": 2,
+   "gold_pages": [
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     3
+    ],
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-28",
+   "id": "FA-021",
+   "kind": "cross_doc",
+   "n_pages": 11,
+   "gold_pages": [
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     8
+    ],
+    [
+     "230119 (보도자료) 100개 공공기관 안전관리등급 심사 착수.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-29",
+   "id": "FA-022",
+   "kind": "cross_doc",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "2021년도 공공기관 안전관리등급 평가 편람.pdf",
+     27
+    ],
+    [
+     "★★(보도자료) 공공기관 안전관리 개선실적 점검 결과(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-30",
+   "id": "FA-023",
+   "kind": "cross_doc",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     2
+    ],
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     4
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-31",
+   "id": "FB-020",
+   "kind": "cross_doc",
+   "n_pages": 8,
+   "gold_pages": [
+    [
+     "2023년도 공공기관 경영평가편람.pdf",
+     20
+    ],
+    [
+     "221005 QA_경영평가편람 수정_최종.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-32",
+   "id": "FB-021",
+   "kind": "cross_doc",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "221005 QA_경영평가편람 수정_최종.pdf",
+     6
+    ],
+    [
+     "230203 보도자료 ★.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-33",
+   "id": "FA-024",
+   "kind": "calc",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     3
+    ],
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-34",
+   "id": "FA-025",
+   "kind": "calc",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-35",
+   "id": "FB-022",
+   "kind": "calc",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "★★ 2022년도 공공기관 고객만족도 조사 결과(최종).pdf",
+     1
+    ],
+    [
+     "★★ 2022년도 공공기관 고객만족도 조사 결과(최종).pdf",
+     1
+    ],
+    [
+     "★★ 2022년도 공공기관 고객만족도 조사 결과(최종).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-36",
+   "id": "FB-023",
+   "kind": "calc",
+   "n_pages": 13,
+   "gold_pages": [
+    [
+     "보도자료.pdf",
+     1
+    ],
+    [
+     "보도자료.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-37",
+   "id": "FA-026",
+   "kind": "edge",
+   "n_pages": 14,
+   "gold_pages": [
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-38",
+   "id": "FA-027",
+   "kind": "edge",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     9
+    ],
+    [
+     "230428 2022년도 공공기관 경영공시 보도자료.pdf",
+     9
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-39",
+   "id": "FB-025",
+   "kind": "edge",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "★★ 2022년도 공공기관 고객만족도 조사 결과(최종).pdf",
+     3
+    ],
+    [
+     "★★ 2022년도 공공기관 고객만족도 조사 결과(최종).pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-40",
+   "id": "FB-026",
+   "kind": "edge",
+   "n_pages": 11,
+   "gold_pages": [
+    [
+     "2023년도 공공기관 경영평가편람.pdf",
+     73
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-41",
+   "id": "final-edge-03",
+   "kind": "edge",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "240509 (9시30분) 착한가격업소를 더 쉽게 찾을 수 있고 더 편리하게 이용할 수 있습니다(지역경제과)_.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-42",
+   "id": "FA-028",
+   "kind": "edge",
+   "n_pages": 7,
+   "gold_pages": [
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-43",
+   "id": "FA-029",
+   "kind": "edge",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220429_2021년도 공공기관 경영정보공시 보도자료_최종.pdf",
+     6
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-44",
+   "id": "FB-027",
+   "kind": "edge",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "230203 보도자료 ★.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-45",
+   "id": "FB-028",
+   "kind": "edge",
+   "n_pages": 3,
+   "gold_pages": [
+    [
+     "보도자료.pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-46",
+   "id": "final-edge-10",
+   "kind": "edge",
+   "n_pages": 8,
+   "gold_pages": [
+    [
+     "240613(석간) 대학생들의 창의적 아이디어로 과학적 재난안전 관리방안을 모색한다(재난안전데이터과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-47",
+   "id": "FA-030",
+   "kind": "edge",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-48",
+   "id": "FB-029",
+   "kind": "edge",
+   "n_pages": 9,
+   "gold_pages": [
+    [
+     "2023년도 공공기관 경영평가편람.pdf",
+     22
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-49",
+   "id": "final-edge-12",
+   "kind": "edge",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "221006 편람 수정 보도자료-최종.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-50",
+   "id": "final-edge-13",
+   "kind": "edge",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220603-재무위험기관 집중관리 보도자료★.pdf",
+     2
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-51",
+   "id": "final-edge-15",
+   "kind": "edge",
+   "n_pages": 11,
+   "gold_pages": [
+    [
+     "240627 (11시35분) 2024 유엔 공공행정 포럼 및 시상식 폐막 공공행정 혁신 플랫폼 대장정 마무리(행정한류담당관).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-52",
+   "id": "D-new-1",
+   "kind": "edge",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "★★ 2022년도 공공기관 고객만족도 조사 결과(최종).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-53",
+   "id": "D-new-2",
+   "kind": "edge",
+   "n_pages": 13,
+   "gold_pages": [
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     4
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-54",
+   "id": "D-new-3",
+   "kind": "edge",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "★★ 2022년도 공공기관 고객만족도 조사 결과(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-55",
+   "id": "final-edge-17",
+   "kind": "edge",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "240613(석간) 대학생들의 창의적 아이디어로 과학적 재난안전 관리방안을 모색한다(재난안전데이터과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-56",
+   "id": "final-edge-18",
+   "kind": "edge",
+   "n_pages": 5,
+   "gold_pages": [
+    [
+     "240627 (11시35분) 2024 유엔 공공행정 포럼 및 시상식 폐막 공공행정 혁신 플랫폼 대장정 마무리(행정한류담당관).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-57",
+   "id": "FA-031",
+   "kind": "edge",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "220504_2021년도 공공기관 안전관리등급 심사 결과 보도자료(최종).pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-58",
+   "id": "FB-030",
+   "kind": "edge",
+   "n_pages": 14,
+   "gold_pages": [
+    [
+     "2023년도 공공기관 경영평가편람.pdf",
+     20
+    ]
+   ],
+   "gold_in_input": false,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-60",
+   "id": "final-edge-16",
+   "kind": "edge",
+   "n_pages": 9,
+   "gold_pages": [
+    [
+     "240627 (11시35분) 2024 유엔 공공행정 포럼 및 시상식 폐막 공공행정 혁신 플랫폼 대장정 마무리(행정한류담당관).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-61",
+   "id": "final-edge-11",
+   "kind": "edge",
+   "n_pages": 6,
+   "gold_pages": [
+    [
+     "240613(석간) 대학생들의 창의적 아이디어로 과학적 재난안전 관리방안을 모색한다(재난안전데이터과).pdf",
+     1
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  },
+  {
+   "row_id": "fv3-62",
+   "id": "FE-062",
+   "kind": "edge",
+   "n_pages": 4,
+   "gold_pages": [
+    [
+     "220603-재무위험기관 집중관리 보도자료★.pdf",
+     3
+    ]
+   ],
+   "gold_in_input": true,
+   "truncated": false
+  }
+ ]
+}

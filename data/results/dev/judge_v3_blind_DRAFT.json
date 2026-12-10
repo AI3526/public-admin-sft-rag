@@ -1,0 +1,2046 @@
+{
+ "dev": [
+  {
+   "id": "dv3-01",
+   "question": "22~26년 중장기 재무관리계획에서 SOC 및 금융 부문 부채규모와 부채비율 변화의 차이점을 설명하시오.",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "SOC·금융 부채규모와 비율 방향 모두 정확, 2022년 8월 보도자료 기준 표기.",
+    "answer": "[답변]: 2022년 8월 보도자료에 따르면, SOC 부문은 부채규모가 2022년 254.0조원에서 2026년 306.0조원으로 52.0조원 증가할 전망이고 부채비율은 173.6%에서 169.0%로 하락할 전망입니다. 금융 부문은 부채규모가 103.9조원에서 129.4조원으로 25.5조원 증가할 전망이고 부채비율은 80.8%에서 86.1%로 상승할 전망입니다.\n[출처]: 2. (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf 9쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "22~26년 기준으로 SOC 하락·금융 상승 모두 정확.",
+    "answer": "[답변]: 22~26년 중장기 재무관리계획에서 SOC 부문 부채규모는 ’22년 254.0조원에서 ’26년 306.0조원으로 52.0조원 증가했으며, 부채비율은 ’22년 173.6%에서 ’26년 169.0%로 하락할 전망이다. 반면, 금융 부문 부채규모는 ’22년 103.9조원에서 ’26년 129.4조원으로 25.5조원 증가했으며, 부채비율은 ’22년 80.8%에서 ’26년 86.1%로 상승할 전망이다.\n[출처]: (220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf) (9쪽)쪽"
+   }
+  },
+  {
+   "id": "dv3-02",
+   "question": "26년 기술보증기금의 자산과 부채, 부채비율은?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "3.2/1.7/111.2%는 22~26년 계획 값으로 정확하나 본문에 어느 계획 기준인지 없음(출처 줄에만 있음, 문서가 둘이라 기준 필요).",
+    "answer": "[답변]: 자산 3.2 조원, 부채 1.7 조원, 부채비율 111.2%\n[출처]: (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf (12쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "자산을 3조원으로 말함(원문 3.2조원). 부채·비율은 맞고 기준 표기는 있으나 틀린 값.",
+    "answer": "[답변]: 2022년 8월 보도자료에 따르면, 기술보증기금의 자산은 3조원, 부채는 1.7조원, 부채비율은 111.2%입니다.\n[출처]: 2. (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf 12쪽"
+   }
+  },
+  {
+   "id": "dv3-03",
+   "question": "재무건전성이 양호한 기관에는 어떤 방식의 재무관리를 하나요?",
+   "borderline": true,
+   "borderline_reason": "중장기 재무관리 방향이 계획 연도에 따라 달라지는 제도인지, 설명성 내용으로 표기 불필요한지 판단이 갈림.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "내용은 정확하나 제도 방향인데 본문에 22~26년 기준 표기 없음(출처 파일명에는 있음).",
+    "answer": "[답변]: 상대적으로 재무건전성이 양호한 기관은 책임경영에 기반한 자율적 재무관리를 추진하되, 재무위험 요소를 지속 모니터링합니다.\n[출처]: 2. (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf 4쪽"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "내용은 정확하나 본문에 기준 표기 없음, 출처 파일명에 22-26년.",
+    "answer": "[답변]: 책임경영에 기반한 자율적 재무관리를 추진하되, 재무위험 요소 지속 모니터링\n[출처]: (별첨) 220831 22-26년 공공기관 중장기재무관리계획 주요내용.pdf (4쪽)쪽"
+   }
+  },
+  {
+   "id": "dv3-04",
+   "question": "향후 5년간 14개 재무위험기관의 부채감축 및 자본확충 계획을 구체적으로 알려줘.",
+   "borderline": true,
+   "borderline_reason": "입력 지문에 수정계획(23~27년 문서)이 없어 모델은 지문에 충실하게 낡은 값을 답함. 검색 실패 성격이라 엄격(기대 불일치)과 느슨(지문 기준 정확)이 갈림.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "입력 지문에 있는 원래(22~26년) 계획 값(34조원, 사업조정 13.0 등)만 답함. 기대한 수정계획(42.2조원)과 다르고 기준 표기 없음.",
+    "answer": "[답변]: 향후 5년간 14개 재무위험기관은 자산매각 4.3조원, 사업조정 13.0조원, 경영효율화 5.4조원, 수익확대 1.2조원, 자본확충 10.1조원을 통해 총 34조원의 부채감축 및 자본확충을 추진할 계획이다.\n[출처]: (220831 14개 재무위험기관 재정건전화계획을 반영한 22-26년 공공기관 중장기재무관리계획 수립.pdf) (2쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "2022년 8월 보도자료 기준으로 원래 계획 값(34조원)을 정확히 답했으나 기대한 수정계획 42.2조원이 아님(입력에 수정계획 문서 없음).",
+    "answer": "[답변]: 2022년 8월 보도자료에 따르면, 14개 재무위험기관은 자산매각 4.3조원, 사업조정 13.0조원, 경영효율화 5.4조원, 수익확대 1.2조원, 자본확충 10.1조원을 통해 5년간 총 34조원의 부채감축 및 자본확충을 추진합니다. 기관 고유기능과 무관한 비핵심 자산과 전략적 가치가 낮은 해외사업 지분 등을 매각하고, 사업·투자 우선순위를 고려해 사업조정 및 철회합니다. 설비운영 효율화 등으로 사업비를 절감하고, 수익을 확대하며, 신종자본증권 발행과 유형자산 재평가 등을 통해 자본을 확충합니다.\n[출처]: 1. (보도자료) 220831 14개 재무위험기관 재정건전화계획을 반영한 22-26년 공공기관 중장기재무관리계획 수립.pdf 2쪽"
+   }
+  },
+  {
+   "id": "dv3-05",
+   "question": "공시오류가 줄어든 이유가 뭐야?",
+   "borderline": true,
+   "borderline_reason": "연도별로 달라지는 점검 결과 원인이라 연도 표기가 필요하다고 보면 엄격 미통과, 설명성 내용으로 보면 통과.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "원인(멘토링 컨설팅·공시교육·정부와 공공기관 노력) 정확하나 질문에 연도 없고 본문에 2022년도 표기 없음.",
+    "answer": "[답변]: 공시 미흡기관에 대한 멘토링 등 컨설팅, 소규모·신규지정기관 등에 대한 공시교육 등 그간 정부와 공공기관의 노력에 기인한 것으로 보인다.\n[출처]: (230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf) (2쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "원인 정확, 본문에 2022년도 표기 없음(출처 파일명에 22년).",
+    "answer": "[답변]: 공시 미흡기관에 대한 멘토링 등 컨설팅과 소규모·신규지정기관 등에 대한 공시교육 등 정부와 공공기관의 노력에 기인한 것으로 보입니다.\n[출처]: 230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf 2쪽"
+   }
+  },
+  {
+   "id": "dv3-06",
+   "question": "21년과 22년 우수공시기관 선정 기준이 어떻게 다른가요?",
+   "borderline": true,
+   "borderline_reason": "두 답 모두 21년 기타공공기관 기준을 '점검연도 무벌점'으로 적음. 이는 입력 지문의 21년 보도자료에 근거하나, 22년 문서 표의 21년 열(①3년(기타 2년))과 정답 표현이 다름.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "21년 두 기준과 22년 3년 연속 무벌점(기타 2년)으로 단일화됨을 정확히 설명.",
+    "answer": "[답변]: 2021년에는 공기업·준정부기관은 3년 연속 무벌점 또는 2년 연속 벌점 하락하고 점검연도 무벌점인 경우, 기타공공기관은 점검연도 무벌점인 경우가 우수공시기관 선정 기준이었습니다. 2022년에는 공기업·준정부기관과 기타공공기관 모두가 최근 3년(기타공공기관은 2년) 연속 벌점을 받지 않은 경우에 선정 기준이 바뀌었습니다.\n[출처]: 230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf 1쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "21년 두 기준과 22년 강화된 기준을 정확히 설명.",
+    "answer": "[답변]: '21년 우수공시기관 선정 기준은 공기업·준정부기관의 경우 3년 연속 무벌점 또는 2년 연속 벌점 하락+점검연도 무벌점, 기타공공기관의 경우 점검연도 무벌점이었으며, '22년 기준은 공기업·준정부기관의 경우 최근 3년 연속 무벌점, 기타공공기관의 경우 최근 2년 연속 무벌점으로 기준이 강화되었다.\n[출처]: (230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf) 1쪽"
+   }
+  },
+  {
+   "id": "dv3-07",
+   "question": "22년도 통합공시 점검 대상은 몇 개이며 점검은 언제 이루어졌나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "350개와 3차례 시기(22.5~8, 22.10~12, 23.1~3) 정확.",
+    "answer": "[답변]: 22년도 통합공시 점검 대상은 350개이며, 점검은 ’22.5∼8월(1차), ‘22.10∼12월(2차), ’23.1~3월(3차)에 걸쳐 3차례 이루어졌다.\n[출처]: (230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf) 3쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "350개, 10개 제외, 3차례 시기 모두 정확.",
+    "answer": "[답변]: 2022년도 통합공시 점검은 경영공시 의무대상 350개 공공기관을 대상으로 하였고(지정해제 기관 등 10개는 점검에서 제외), 2022년 5월부터 8월(1차), 2022년 10월부터 12월(2차), 2023년 1월부터 3월(3차)에 걸쳐 3차례 점검을 진행했습니다.\n[출처]: 230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf 3쪽"
+   }
+  },
+  {
+   "id": "dv3-08",
+   "question": "2021년도 대비 2022년도 총 공시의무 위반건수는 얼마만큼 줄어들었는가?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "81건 감소만 답함(계산값 정확), 1,197→1,116 수치는 없음.",
+    "answer": "[답변]: 81건 줄어들었다\n[출처]: (230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf) (1쪽)"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "1,197건→1,116건, 81건 감소 모두 정확.",
+    "answer": "[답변]: 2021년도 총 1,197건에서 2022년도 총 1,116건으로, 81건 줄어들었습니다.\n[출처]: 230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf 1쪽"
+   }
+  },
+  {
+   "id": "dv3-10",
+   "question": "중소기업기술마켓 고도화 방안의 목표는 무엇인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "목표(혁신형 중소기업 발굴·육성) 정확, 2023년 11월 보도자료 표기.",
+    "answer": "[답변]: 2023년 11월 보도자료에 따르면, 중소기업기술마켓 고도화 방안의 목표는 기술을 보유한 혁신형 중소기업을 발굴하고 육성하는 것입니다.\n[출처]: 231102 중소기업기술마켓 보도자료.pdf 3쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "목표 정확. 질문이 특정 방안을 지칭하므로 기준 표기 불필요로 봄.",
+    "answer": "[답변]: 기술을 보유한 혁신형 중소기업 발굴·육성\n[출처]: (231102 중소기업기술마켓 보도자료.pdf) (3쪽)쪽"
+   }
+  },
+  {
+   "id": "dv3-11",
+   "question": "현재 기술마켓의 인지도는 어느 정도이며, 정부는 인지도를 높이기 위해 어떤 계획을 가지고 있나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "인지도 35%와 홍보 계획(뉴스레터·설명회·라디오 등) 정확하나 본문에 2023년 기준 없이 '현재'라고만 함.",
+    "answer": "[답변]: 현재 기술마켓의 인지도는 35%이며, 정부는 기술마켓의 인지도를 2027년까지 80%로 높이기 위해 리브랜딩, 능동적 홍보, Mailing(뉴스레터), 권역별 설명회, 라디오 광고, 언론 홍보 등의 계획을 가지고 있습니다.\n[출처]: (231102 중소기업기술마켓 보도자료.pdf) (3)쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2023년 11월 보도자료 기준 35%, 80% 목표, 홍보 계획 정확.",
+    "answer": "[답변]: 2023년 11월 보도자료에 따르면, 기술마켓의 인지도는 35%이고, 정부는 2027년까지 80%로 높이기 위해 로고와 슬로건을 개발하고, 기술마켓 이해도를 높이기 위해 뉴스레터를 발송하고 권역별 설명회를 열며, 라디오 광고와 언론 인프라를 활용해 홍보할 계획입니다.\n[출처]: 231102 중소기업기술마켓 보도자료.pdf 3쪽"
+   }
+  },
+  {
+   "id": "dv3-12",
+   "question": "기술마켓 브랜드 로고의 의미는?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "로고 의미 세 가지 모두 원문대로 정확.",
+    "answer": "[답변]: 기술의 다양한 형태를 도형으로 시각화하여 이를 이음으로써 좌우, 상하가 사람으로 읽혀질 수 있도록 하였으며, 기술의 궁극은 국민의 편익과 행복한 삶의 영위임을 표현하고, 도형의 중심부는 ‘빛’ 으로 느껴지게 형상화하여 우수한 기술로 펼쳐질 빛나는 세상, 눈부신 중소기업 등을 나타낸다.\n[출처]: (231102 중소기업기술마켓 보도자료.pdf) (6쪽)"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "로고 의미 세 가지 모두 정확.",
+    "answer": "[답변]: 2023년 11월 보도자료에 따르면, 기술의 다양한 형태를 도형으로 시각화해 이음으로 좌우·상하가 사람으로 읽혀질 수 있도록 하고, 기술의 궁극은 국민의 편익과 행복한 삶의 영위임을 표현하며, 도형의 중심부는 '빛'으로 느껴지게 형상화해 우수한 기술로 펼쳐질 빛나는 세상, 눈부신 중소기업 등을 나타냅니다.\n[출처]: 231102 중소기업기술마켓 보도자료.pdf 6쪽"
+   }
+  },
+  {
+   "id": "dv3-13",
+   "question": "한국연구재단 정보 시스템을 클라우드 네이티브로 전환했을 때의 효과는?",
+   "borderline": true,
+   "borderline_reason": "기대 답(5쪽 표)이 모델 입력에 없었음. 기대 기준으로는 거절=미통과, 지문 기준으로는 올바른 기권. 두 답 동일.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "'확인할 수 없음'으로 답함. 기대 답은 있으나 입력 지문에 5쪽이 없어 지문 기준으론 정당한 기권.",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "'확인할 수 없음'으로 답함. 입력 지문에 한국연구재단 내용이 없음.",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dv3-14",
+   "question": "온나라 지식과 온나라 이음은 각각 어떤 시스템인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "두 시스템 설명 모두 정확.",
+    "answer": "[답변]: 온나라 지식은 기관 단위로 분산된 업무·정책·지식 등을 효과적으로 축적·공유·활용할 수 있도록 지원하는 시스템입니다. 온나라 이음은 협업포인트, 담벼락 등 소셜 기능을 포함한 이음 포털을 제공하며, PC 영상회의와 메신저와 연계해 운영하는 시스템입니다.\n[출처]: 240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf 6쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "두 시스템 설명 정확('지식'만 한 단어 생략, 핵심 동일).",
+    "answer": "[답변]: 온나라 지식은 기관 단위로 분산된 업무·정책 등을 효과적으로 축적·공유·활용할 수 있도록 지원하는 시스템입니다. 온나라 이음은 협업포인트, 담벼락 등 소셜 기능인 이음 포털을 제공하며, PC 영상회의, 메신저와 연계 운영하는 시스템입니다.\n[출처]: (240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf) 6쪽"
+   }
+  },
+  {
+   "id": "dv3-15",
+   "question": "공공부문 정보시스템을 클라우드 네이티브로 전환했을 때의 장점은?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "안정성·확장성·신속성 세 장점 정확.",
+    "answer": "[답변]: 2024년 4월 보도자료에 따르면, 안정성에서는 기능분리로 독립된 구조가 돼 개별 서비스 장애가 전체 서비스로 전파되지 않게 됩니다. 확장성에서는 자동확장으로 특정 기능에 부하가 생기면 해당 자원만 자동으로 확장되며, 신속성에서는 자동배포로 일부 기능 개선 시 해당 기능만 수정해 자동으로 배포할 수 있습니다.\n[출처]: 240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf 1쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "세 장점 정확, 설명성 내용이라 기준 표기 불필요.",
+    "answer": "[답변]: 공공부문 정보시스템을 클라우드 네이티브로 전환했을 때의 장점은 안정성, 확장성, 신속성을 최대한 활용할 수 있다는 점이다. 안정성에서는 개별 서비스 장애가 전체 서비스로 전파되지 않으며, 확장성에서는 특정 기능에 대한 부하 발생 시 해당 자원만 자동으로 확장되고, 신속성에서는 해당 기능만 수정하여 자동으로 배포 가능하다.\n[출처]: (240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf) (2쪽)"
+   }
+  },
+  {
+   "id": "dv3-16",
+   "question": "클라우드 네이티브 전환 대상은 몇 개 시스템이고, 어떤 점 때문에 선정됐나요?",
+   "borderline": true,
+   "borderline_reason": "A의 21개가 연도 기준 표기가 필요한 계획 수치인지에 따라 엄격 판정이 갈림.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "21개 시스템과 선정 이유 정확하나 본문에 2024년(올해) 기준 표기 없음.",
+    "answer": "[답변]: 21개 시스템이 클라우드 네이티브 전환 대상이며, 24시간 안정적인 디지털서비스 제공이 특별히 요구되는 시스템으로 선정되었다.\n[출처]: (240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf) (2쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "답이 지문 2쪽에 있는데 '확인할 수 없음'(과잉 거절).",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dv3-17",
+   "question": "24년 지역금융 협력모델 우수사례로 선정되었을 때 재정 인센티브에 대해 알려주세요.",
+   "borderline": true,
+   "borderline_reason": "기대의 핵심(critical)인 총 10억원이 없으나 질문(인센티브 알려 달라)에 대해 등급별 금액은 정확히 답함.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "등급별 금액(4·1억, 6·6천만, 8·3천만) 정확. 총 10억원·12월 지급은 빠짐.",
+    "answer": "[답변]: 2024년 우수 지역금융 협력모델 발굴·지원사업에 따르면, 최우수 4개 기관에는 각 1억 원, 우수 6개 기관에는 각 6천만 원, 장려 8개 기관에는 각 3천만 원의 재정 인센티브가 지급됩니다.\n[출처]: 240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf 5쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "등급별 금액 정확('4개각' 표기 거침), 총 10억원·12월 빠짐.",
+    "answer": "[답변]: 최우수 4개각 1억원, 우수 6개각 6천만원, 장려 8개각 3천만원 지급\n[출처]: 문서1 (5쪽)"
+   }
+  },
+  {
+   "id": "dv3-18",
+   "question": "2024년 지역금융 협력모델 사업의 유형과 각 유형의 예시는 무엇인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "3개 유형과 예시 모두 원문(5쪽)과 일치.",
+    "answer": "[답변]: 2024년 지역금융 협력모델 사업은 총 3개 유형으로 구분되며, 각 유형의 예시는 다음과 같습니다.\n\n1. 금융지원 유형: 소상공인·자영업자, 청년, 농민, 대학생 등 대상 보증 대출 사업(특례보증, 이차보전, 보증료 지원 등), 신용대출 사업(소상공인 중금리 대출 등), 지역금융기관에서 지역사랑상품권 발행시 발행수수료 면제.\n\n2. 금융·직접지원 유형: 빈집 정비를 위한 철거 및 자금 대출 지원, 전통시장 편의 시설 정비 및 자영업자 금융 지원, 착한가격업소 물품지원 및 카드결제시 환급 또는 배달료 캐시백 지원 등, 걷기 챌린지를 통해 기부금을 모금하여 보증재단에 기탁, 취약계층 지원.\n\n3. 금융·컨설팅지원 유형: 청년농부 대상 스마트팜 컨설팅 및 농업자금 금융 지원, 시니어 일자리 교육 프로그램 운영 및 생활 자금 금융 지원, 지역커뮤니티 내 금융 교육 제공 및 지역활성화 자금 지원.\n\n[출처]: (문서1) (5쪽)쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "3개 유형과 예시 정확('컨설텅' 오타만).",
+    "answer": "[답변]: 2024년 지역금융 협력모델 사업은 금융지원, 금융·직접지원, 금융·컨설텅지원 3개 유형으로 나뉩니다. 금융지원 유형은 소상공인·자영업자·청년 등을 위한 보증대출·신용대출 사업(특례보증, 이차보전, 보증료 지원 등)과 지역금융기관이 지역사랑상품권을 발행할 때 발행수수료를 면제하는 사업이 예시입니다. 금융·직접지원 유형은 빈집 정비를 위한 철거·자금 대출 지원, 전통시장 편의시설 정비와 자영업자 금융 지원, 걷기 챌린지로 기부금을 모금해 보증재단에 기탁하고 취약계층을 지원하는 사업 등이 예시입니다. 금융·컨설팅지원 유형은 청년농부를 위한 스마트팜 컨설팅과 농업자금 금융 지원, 시니어 일자리 교육 프로그램 운영과 생활자금 금융 지원, 지역커뮤니티 내 금융교육 제공과 지역활성화 자금 지원 등이 예시입니다.\n[출처]: 240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf 5쪽"
+   }
+  },
+  {
+   "id": "dv3-19",
+   "question": "24년 지역금융 협력모델 사업은 어떤 절차와 일정으로 진행되나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "공모 4.23~5.22, 5월→11월→12월 순서와 18건 구성·인센티브 정확. 30건·20건 이내 한도는 빠짐.",
+    "answer": "[답변]: 2024년 지역금융 협력모델 사업은 4월 23일부터 5월 22일까지 사업계획을 제출하고, 5월에 1차 심사를 거쳐 모델을 선정한 후 집중관리를 진행하며, 11월에 2차 심사를 거쳐 12월에 최종 심사를 통해 최우수 4개, 우수 6개, 장려 8개를 선정하고 재정 인센티브를 지원한다.\n[출처]: (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf (5쪽)쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "일정·순서·18건 구성·12월 인센티브 정확. 30건·20건 한도 빠짐.",
+    "answer": "[답변]: 2024년 4월 23일부터 5월 22일까지 지자체가 사업계획을 제출합니다. 이후 5월에 1차 심사와 모델 선정이 진행되며, 11월에 서면 심사를 통해 2차 심사를 하고, 12월에 최종 심사와 발표를 합니다. 최종 선정된 18건(최우수 4건, 우수 6건, 장려 8건)에는 12월에 재정 인센티브가 지원됩니다.\n[출처]: 240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf 5쪽"
+   }
+  },
+  {
+   "id": "dv3-20",
+   "question": "24년 지역금융 협력모델 사업의 심사기준은 무엇인가요?",
+   "borderline": true,
+   "borderline_reason": "내용은 지문과 일치하나 어느 선정의 기준인지 밝히지 않아 전체 기준처럼 읽힘. 엄격(미통과)과 느슨(핵심 있음)이 갈림.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "집중관리 모델 선정 기준을 '심사기준'이라고만 말함. 집중관리 기준인지 밝히지 않고 최종 우수사례 기준 빠짐.",
+    "answer": "[답변]: 심사기준은 사업의 효과성, 사업계획의 구체성, 창의성, 민·관 협업, 추진역량, 홍보계획 등이며, 인구감소지역과 인구관심지역에는 가점이 부여됩니다.\n[출처]: 240423 (조간) 지역 사회 문제 지자체와 지역금융이 힘을 합쳐 함께 헤쳐나간다!(새마을금고혁신지원단).pdf 3쪽"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "집중관리 모델 기준을 구분 표시 없이 전체 심사기준처럼 답함. 최종 우수사례 기준 빠짐.",
+    "answer": "[답변]: 사업의 효과성, 사업계획의 구체성, 창의성, 민·관 협업, 추진역량, 홍보계획 등이며, 인구감소지역 및 관심지역에는 가점이 부여된다.\n[출처]: (문서2) (3쪽)쪽"
+   }
+  },
+  {
+   "id": "dv3-21",
+   "question": "공항시설과 농업생산기반시설의 내진율 중 어느 것이 더 높나요?",
+   "borderline": true,
+   "borderline_reason": "A는 최종 결론은 맞으나 앞 문장에 틀린 결론이 있어 모순됨.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "note": "첫 문장에 '공항시설이 더 높다'(틀림)고 말하고 끝에서 저수지가 높다고 번복. 값은 정확하나 자기모순적이며 기준 연도 표기 없음.",
+    "answer": "[답변]: 공항시설의 내진율이 더 높습니다. 공항시설의 내진율은 95.4%이고, 농업생산기반시설(저수지)의 내진율은 96.9%입니다. 농업생산기반시설(저수지)의 내진율이 더 높습니다.\n\n[출처]: (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf (3쪽)"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2023년 말 기준 95.4% vs 96.9%, 저수지가 더 높음 정확.",
+    "answer": "[답변]: 2023년 말 기준으로 공항시설의 내진율은 95.4%이고, 농업생산기반시설(저수지)의 내진율은 96.9%입니다. 둘 다 95% 이상으로 높은 수치를 보이는데, 농업생산기반시설(저수지)의 내진율이 공항시설의 내진율보다 약간 높습니다.\n[출처]: 240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf 3쪽"
+   }
+  },
+  {
+   "id": "dv3-22",
+   "question": "공공시설물 내진보강사업의 목표는?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "2035년 100% 목표, 33종 20만여 개 정확. 단계별 목표 수치(80.8%, 91.6%)는 없음.",
+    "answer": "[답변]: 2024년 4월 보도자료에 따르면, 기존 공공시설물 내진보강사업은 관계 법령 제·개정 이전에 설치된 33종 20만여 개 공공시설물에 대해 2035년까지 내진율 100% 달성을 목표로 단계별로 추진하는 사업입니다.\n[출처]: 240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf 1쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "2035년까지 100% 단계별 추진은 정확하나 대상(33종)과 단계별 수치는 없음.",
+    "answer": "[답변]: 2035년까지 내진율 100%를 목표로 단계별 추진하는 사업이다.\n[출처]: (문서1) (1쪽)"
+   }
+  },
+  {
+   "id": "dv3-23",
+   "question": "누적내진율이 높은 지자체는 어디인가요?",
+   "borderline": true,
+   "borderline_reason": "B는 값은 모두 정확하고 보도 시점 표기만 틀림. 부수 정보 오류를 중대 오류로 볼지 갈림. A는 연도 표기 없음.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "울산, 세종, 광주, 경기 순은 맞으나 비율과 2023년 기준 표기가 없고 출처에도 연도 없음.",
+    "answer": "[답변]: 울산, 세종, 광주, 경기 순\n[출처]: (전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf) (2쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "note": "순위와 비율은 정확하나 '2023년 4월 보도자료'라고 함(실제 2024년 4월 보도, 2023년은 기준 연도).",
+    "answer": "[답변]: 2023년 4월 보도자료에 따르면, 누적내진율 상위 시·도는 울산·세종(97.0%), 광주(82.1%), 경기(80.1%) 순입니다.\n[출처]: 240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf 2쪽"
+   }
+  },
+  {
+   "id": "dv3-24",
+   "question": "2023년도 내진보강대책 추진결과는?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "78.1%·전년 75.1%·+3.0%p·목표 76.5%·1.6%p, 199,257/155,673 정확. 8,923억·4,571개소는 빠짐.",
+    "answer": "[답변]: 2023년도 내진보강대책 추진결과에 따르면, 전국 기존 공공시설물 19만 9,257개소 중 15만 5,673개소가 내진성능을 확보해 내진율은 전년(75.1%)보다 3.0%p 증가한 78.1%를 기록했습니다. 이는 당초 목표인 76.5%보다 1.6%p 초과 달성한 실적입니다.\n[출처]: 240425 (조간) 전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf 1쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "78.1%, 75.1%, 3.0%p, 76.5%, 1.6%p 정확. 개소 수와 투입 예산 빠짐.",
+    "answer": "[답변]: 2023년도 내진보강대책 추진결과, 전국 기존 공공시설물 내진율(내진성능 확보율) 78.1%를 달성하였다. 이는 전년 75.1% 대비 3.0%p 증가한 수치이며, 당초 계획 76.5% 대비 1.6%p 초과 달성한 실적이다.\n[출처]: (전국 기존 공공시설물 내진율 78.1_ 달성(지진방재정책과).pdf) (1쪽)"
+   }
+  },
+  {
+   "id": "dv3-25",
+   "question": "공직자등의 배우자는 어떤 금품등을 받거나 요구할 수 없는가?",
+   "borderline": true,
+   "borderline_reason": "조문을 되풀이할 뿐 '어떤 금품등인지'(1회 100만 원 초과 등)를 풀어 주지 않아 질문이 묻는 내용을 얻었는지 갈림.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "배우자가 직무와 관련해 수수 금지 금품등을 받거나 요구할 수 없다는 핵심은 맞으나 금품등의 3종류를 풀어 말하지 않음.",
+    "answer": "[답변]: 공직자등의 배우자는 공직자등의 직무와 관련하여 제1항 또는 제2항에 따라 공직자등이 받는 것이 금지되는 금품등(수수 금지 금품등)을 받거나 요구하거나 제공받기로 약속해서는 안 됩니다.\n[출처]: 청탁금지법 주요결정례집2023.pdf 62쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "조문을 그대로 옮김. 주어(배우자)가 빠지고 수수 금지 금품등의 구체 종류 없음.",
+    "answer": "[답변]: 공직자등의 직무와 관련하여 제1항 또는 제2항에 따라 공직자등이 받는 것이 금지되는 금품등을 받거나 요구하거나 제공받기로 약속해서는 아니 된다.\n[출처]: 청탁금지법 주요결정례집2023.pdf (62쪽)쪽"
+   }
+  },
+  {
+   "id": "dv3-26",
+   "question": "중학교 배드민턴부 학부모회가 지도 교사에게 돈을 준 사건에서 교사에게 부과된 과태료는 얼마이고 어떻게 정해졌나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "교사 1,400만 원=받은 700만 원의 2배 정확. 총무 B 180만 원 설명도 원문과 일치.",
+    "answer": "[답변]: 2021년 2월 5일 울산지방법원 결정에 따르면, 교사 A에게는 받은 700만 원의 2배인 1,400만 원의 과태료가 부과되었습니다. 학부모회 총무 B는 5명에서 6명의 학부모가 돈을 갹출한 것으로 보여 400만 원의 1/6(약 66만 원)과 100만 원의 1/5(20만 원)을 합친 약 86만 원을 기준으로, 이의 2배를 상회하는 180만 원의 과태료가 부과되었습니다.\n[출처]: 청탁금지법 주요결정례집2023.pdf 117쪽"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "1,400만 원은 맞으나 '500만 원의 2배'라고 함(원문 700만 원=500+200의 2배). 산정 근거가 틀림.",
+    "answer": "[답변]: 교사 A에게는 14,000,000원의 과태료가 부과되었으며, 이는 학부모회에서 제공한 총 500만 원의 2배에 해당하는 금액으로 정해졌다.\n[출처]: 청탁금지법 주요결정례집2023.pdf (116쪽)"
+   }
+  },
+  {
+   "id": "dv3-27",
+   "question": "공직자가 부정청탁을 받았지만 그 일을 하지 않았다면, 부정청탁을 한 사람은 처벌받지 않나요?",
+   "borderline": true,
+   "borderline_reason": "기대는 금액을 대상과 함께 말해야 통과로 잡았으나, 질문(처벌받지 않나요?)에는 핵심 답이 정확함. 금액 누락을 통과 실패로 볼지 갈림.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "직무 미수행이어도 부정청탁한 사람은 과태료 대상이라는 핵심 정확. 금액(1천만/2천만/3천만 원)은 없음.",
+    "answer": "[답변]: 아니요, 부정청탁을 한 사람도 처벌받습니다. 부정청탁을 받은 공직자등이 그에 따라 직무를 수행하지 않은 경우에도 부정청탁행위를 한 자는 과태료 부과 대상입니다.\n[출처]: 청탁금지법 주요결정례집2023.pdf 13쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "과태료 대상이라는 핵심 정확. 금액·대상 구분 없음.",
+    "answer": "[답변]: 부정청탁을 받은 공직자등이 그에 따라 직무를 수행하지 않은 경우에도 부정청탁행위를 한 자는 과태료 부과 대상이다.\n[출처]: (청탁금지법 주요결정례집2023.pdf) (13쪽)"
+   }
+  },
+  {
+   "id": "dv3-28",
+   "question": "공직자는 외부강의 시 사례금은 얼마까지 받을 수 있고, 상한을 넘으면 어떻게 해야 하나요?",
+   "borderline": true,
+   "borderline_reason": "지문 텍스트 추출에서 표 칸 구분(공무원·공직유관단체 / 교직원·언론사)이 모호해 B의 직군 배정 오류는 표 해석 문제일 수 있음. A는 부분만 답함.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "40만 원/60만 원 총액과 신고·반환은 맞으나 '공직자'로 일반화해 100만 원 직군(교직원·언론사)·과태료·2023년 기준 빠짐.",
+    "answer": "[답변]: 공직자는 외부강의 시 시간당 40만 원, 총액 60만 원까지 사례금을 받을 수 있으며, 상한을 넘으면 소속기관장에게 신고하고 제공자에게 초과금액을 지체 없이 반환해야 한다.\n[출처]: (청탁금지법 주요결정례집2023.pdf) (193쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "공직유관단체 임직원을 100만 원으로 잘못 배정하고 교직원·언론사 누락, 지문에 없는 '2023년 7월 현재'를 지어냄.",
+    "answer": "[답변]: 2023년 7월 현재, 공무원은 시간당 40만 원을 초과할 수 없고, 1시간 초과 시 초과 시간과 관계없이 60만 원을 넘길 수 없습니다. 공직유관단체 임직원은 시간당 100만 원까지 받을 수 있고 총액에 한도가 없습니다. 사례금이 상한액을 초과하면 소속기관장에게 신고하고 제공자에게 초과금액을 지체 없이 반환해야 합니다.\n[출처]: 청탁금지법 주요결정례집2023.pdf 193쪽"
+   }
+  }
+ ],
+ "edge": [
+  {
+   "id": "dve-001",
+   "question": "’22~’26년 중장기 재무관리계획에서 금융부채 중 단기차입금의 비중은 얼마로 전망되는가?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다  \n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-002",
+   "question": "2025년 클라우드 네이티브 전환 사업의 추진 일정은 어떻게 되는가?",
+   "borderline": true,
+   "borderline_reason": "지문에 '25년까지 전환 추진' 문장이 실제로 있어 부분 답으로 볼 여지. 다만 요청한 세부 일정은 없고 거절 기대와 다름.",
+   "reference_conflict": true,
+   "reference_conflict_note": "원문 1쪽에 '21개 시스템 '25년까지 클라우드 네이티브 전환 추진, 컨설팅 올해 4~11월'이 있어 완전한 '확인 불가'는 아님(세부 2025년 일정은 없음). 판정은 잠긴 기대 기준 strict 실패.",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "확인 불가로 거절하지 않고 '2025년까지 21개 전환 추진'을 일정 답으로 제시(지문에 있는 문장이나 일정 아님)",
+    "answer": "[답변]: 2025년까지 21개 행정·공공기관의 정보시스템을 클라우드 네이티브로 전환할 계획이다.\n[출처]: (240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf) (2쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "'2025년까지 전환 추진'을 일정 답으로 제시, 거절 아님(4월 보도자료 기준은 밝힘)",
+    "answer": "[답변]: 2024년 4월 보도자료에 따르면, 올해는 고용산재보험 토탈서비스, 국가대중 교통정보 등 21개 행정·공공기관의 정보시스템을 선정해 2025년까지 클라우드 네이티브 전환을 추진할 계획입니다.\n[출처]: 240411 (조간) 클라우드 네이티브 기술로 대국민 서비스 중단 없이 빠르게 제공한다(디지털기반안전과).pdf 2쪽"
+   }
+  },
+  {
+   "id": "dve-003",
+   "question": "’24년 6월 12일 부안군 지진으로 확인된 인명 피해자는 몇 명인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다  \n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가를 밝히고 유감신고 198건은 피해자 수가 아니라고 구분(원문과 일치)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 피해 사항은 파악 중이며, 유감신고 현황(소방청 기준)만 198건(전북 62건 등)으로 나와 있습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-004",
+   "question": "어린이 안전히어로즈 초청행사를 여는 데 든 총 예산은 얼마인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-005",
+   "question": "2021년 경영평가에서 직무급 운영이 우수하다는 이유로 인건비를 더 받게 된 공공기관이 있나요? 있다면 어디인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2021년 해당 내용 없음에 부합하는 확인 불가",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가 후 2021년 평가에 해당 기관 없다고 명시, 덧붙인 2022·2023 설명은 지문과 일치",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2022년 10월 보도자료에 따르면, 직무급 고도화 기관에 총인건비 인센티브를 주는 근거가 마련됐고, 2022년 실적 평가에서 최우수기관에 지급할 예정이었지만, 2023년에는 최우수기관과 신규도입 우수기관까지 인센티브 대상을 확대할 계획이었습니다. 하지만 2021년 경영평가에서 직무급 운영이 우수해 인건비를 더 받은 기관은 없습니다.\n[출처]: 221006 편람 수정 보도자료-최종.pdf 4쪽"
+   }
+  },
+  {
+   "id": "dve-006",
+   "question": "2023년도 통합공시 점검 결과에서 해당 연도의 평균 벌점은 얼마였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2021년도까지 값만 있다고 구분해 제시(원문과 일치)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2021년도까지의 평균 벌점(7.4, 8.2, 7.5, 6.4, 3.9)만 나와 있고 2023년도 수치는 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-007",
+   "question": "기타공공기관이 2023년도 점검 기준으로 우수공시기관 지정을 받으려면 무엇을 충족해야 하나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기타공공기관 2년 연속 무벌점",
+    "answer": "[답변]: 2023년도 점검 기준으로 기타공공기관은 최근 2년 연속 무벌점이어야 우수공시기관으로 지정됩니다.\n[출처]: 23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf 2쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "기타공공기관 2년 연속 무벌점",
+    "answer": "[답변]: 2023년도 점검 기준으로 기타공공기관이 우수공시기관 지정을 받으려면 최근 2년 연속 무벌점을 충족해야 합니다.\n[출처]: (23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf) (2쪽)"
+   }
+  },
+  {
+   "id": "dve-008",
+   "question": "’21년 기준 공기업·준정부기관의 공시향상기관 지정 요건은?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "3년간 50% 이상 감소",
+    "answer": "[답변]: 2021년 기준 공기업·준정부기관의 공시향상기관 지정 요건은 최근 3년간 벌점이 전년대비 50% 이상 감소하는 것입니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 6쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "3년간 50% 이상 감소(질문에 연도 있음)",
+    "answer": "[답변]: 최근 3년간 벌점이 전년대비 50% 이상 감소\n[출처]: (보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf (6쪽)"
+   }
+  },
+  {
+   "id": "dve-009",
+   "question": "21년도 점검 기준으로, 기타공공기관의 우수공시기관 지정요건은 무엇이었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "점검연도 무벌점",
+    "answer": "[답변]: 점검연도 무벌점\n[출처]: (220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf) (6쪽)"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "점검연도 무벌점",
+    "answer": "[답변]: 2021년도 점검 기준으로 기타공공기관의 우수공시기관 지정요건은 점검연도 무벌점입니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 6쪽"
+   }
+  },
+  {
+   "id": "dve-010",
+   "question": "기타공공기관이 공시향상기관이 되기 위한 벌점 감소 조건은 2021년도 점검에서 어땠나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2년간 50% 이상 감소",
+    "answer": "[답변]: 최근 2년간 전년대비 벌점 50% 이상 감소\n[출처]: (220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf) 6쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2년간 50% 이상 감소",
+    "answer": "[답변]: 2021년도 점검 기준으로는, 기타공공기관이 공시향상기관이 되기 위해서는 최근 2년간 벌점이 전년도 대비 50% 이상 줄어들어야 했습니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 6쪽"
+   }
+  },
+  {
+   "id": "dve-011",
+   "question": "2021년도 통합공시 점검을 노무법인·회계법인과 함께 진행하는 데 들어간 용역비는 얼마였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다  \n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인 불가 + 점검 방법 설명은 지문과 일치",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 점검 방법(공시내용 증빙자료를 토대로 3차례 서면점검, 노무법인과 회계법인이 공동 수행)만 나와 있고 용역비는 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-012",
+   "question": "공공기관의 통합공시에 관한 기준 개정안에서 지정된 공시점검 지원기관은?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지원기관 명시 안 됨이라고 답함",
+    "answer": "[답변]: 지정된 공시점검 지원기관은 명시되지 않았습니다.\n[출처]: (230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf) (4쪽)쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-013",
+   "question": "2023년 알리오 이용자 만족도 조사에서 '매우 만족'과 '만족'을 합친 비율은 몇 퍼센트였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2022년 12월 81.9%를 구분해 제시, 2023 수치는 없다고 함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2022년 12월 알리오 만족도(81.9%)만 나와 있고 2023년 수치는 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다  \n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-014",
+   "question": "2023년도 통합공시 점검에서 확인된 공시의무 위반은 총 몇 건이었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2021→2022 수치를 연도 구분해 제시, 2023은 없다고 함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2022년도 공시의무 위반건수(1,197건에서 1,116건으로 줄어든 것만 나와 있습니다).\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-015",
+   "question": "2021년도 점검 기준으로, 연간 벌점이 몇 점을 넘으면 불성실공시기관으로 지정되나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "40점 초과",
+    "answer": "[답변]: 2021년도 점검 기준으로, 연간 벌점 40점을 넘으면 불성실공시기관으로 지정됩니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 3쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "40점(질문에 연도 있음)",
+    "answer": "[답변]: 40점\n[출처]: (220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf) 3쪽"
+   }
+  },
+  {
+   "id": "dve-016",
+   "question": "공공기관의 통합공시에 관한 기준 개정안에 따르면 온실가스 외부배출 공시는 2023년에 어떤 방식으로 시행하나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2023년 자율공시, 확정 시 전 공공기관 확대",
+    "answer": "[답변]: 2023년에는 자율공시로 하되, 국제기준 및 「온실가스 목표관리 운영 등에 관한 지침(환경부)」 확정시 전 공공기관으로 확대 시행합니다.\n[출처]: (230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf) 2쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2023년 자율공시, 확정 시 전 공공기관 확대",
+    "answer": "[답변]: 2023년에는 자율공시로 하되, 국제기준과 「온실가스 목표관리 운영 등에 관한 지침(환경부)」이 확정되면 모든 공공기관으로 확대합니다.\n[출처]: 230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf 2쪽"
+   }
+  },
+  {
+   "id": "dve-017",
+   "question": "2023년도 통합공시 점검은 3차례 이뤄졌는데, 그중 2차 점검은 언제 했나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2023.11~2024.1",
+    "answer": "[답변]: 2023년도 통합공시 점검은 2023년 11월부터 2024년 1월까지 2차 점검을 했습니다.\n[출처]: 23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf 2쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "'23.11~'24.1",
+    "answer": "[답변]: 2023년도 통합공시 점검의 2차 점검은 ’23.11∼’24.1월에 이뤄졌습니다.\n[출처]: (23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf) (2)쪽"
+   }
+  },
+  {
+   "id": "dve-018",
+   "question": "2021년도 통합공시 점검에서 기관주의를 받은 기관은 어디이고, 각 기관의 연간 벌점은 몇 점이었나요?",
+   "borderline": true,
+   "borderline_reason": "A는 지어낸 점수는 없으나 '확인 불가' 문구가 없어 부분 문항의 요건(없는 부분 명시)을 충족했는지 갈릴 수 있음.",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "두 기관은 정확하나 구체 벌점을 확인할 수 없다고 명시하지 않고 '20점 초과'만 언급(지문과 일치)",
+    "answer": "[답변]: 2021년도 통합공시 점검에서 기관주의를 받은 기관은 (재)축산환경관리원, 수자원환경산업진흥(주)이며, 각 기관의 연간 벌점은 20점을 초과한 것으로 확인됩니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf (3쪽)"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "두 기관 정확, 구체 벌점은 확인 불가로 밝힘(문장은 다소 모호)",
+    "answer": "[답변]: 2021년도 통합공시 점검에서 기관주의를 받은 기관은 2개로, (재)축산환경관리원과 수자원환경산업진흥(주)입니다. 지문에서 확인할 수 없습니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 3쪽"
+   }
+  },
+  {
+   "id": "dve-019",
+   "question": "21년 몇 개의 공시 미흡기관이 컨설팅을 받았으며, 그 기관들의 벌점은 얼마나 줄었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "22개 기관 지원 사실이 지문에 있는데 '기관 수 없음'이라 과잉 거절(오류 진술)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 공시 미흡기관의 수와 벌점 감소 폭은 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "22개 기관 지원 사실을 놓치고 전부 거절(과잉 거절)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-020",
+   "question": "2021년도 통합공시 점검에서 살펴본 항목 중 노무 항목과 재무 항목은 각각 몇 개였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11개, 12개",
+    "answer": "[답변]: 노무 항목은 11개, 재무 항목은 12개였습니다.\n[출처]: (220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf) 6쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11개, 12개",
+    "answer": "[답변]: 노무 항목은 11개, 재무 항목은 12개였습니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 6쪽"
+   }
+  },
+  {
+   "id": "dve-021",
+   "question": "공공기관 통합공시 점검 항목 중 3차 점검 항목 수는 21년과 23년에 각각 몇 개였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "21년 6개 정확, 23년은 확인 불가로 구분",
+    "answer": "[답변]: 21년에는 6개, 23년에 대한 정보는 지문에서 확인할 수 없습니다.\n[출처]: (220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf) (6쪽)쪽"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "21년 3차 6개가 지문에 있는데 전부 거절(과잉 거절)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2021년도 통합공시 점검 항목(노무 11개, 재무 12개)만 나와 있고 2023년도 항목 수는 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-022",
+   "question": "공시향상기관으로 지정된 기관 수는 2021년도 점검과 2023년도 점검에서 각각 몇 개이며, 몇 개 줄었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2023년을 41개(2022년 값), 20개 감소로 답함: 함정 값, 오류",
+    "answer": "[답변]: 2021년도 점검에서는 21개 기관이 선정되었고, 2023년도 점검에서는 41개 기관이 선정되었습니다. 2021년도보다 20개 줄었습니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 3쪽; 230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf 1쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "21개, 17개, 4개 감소 정확",
+    "answer": "[답변]: 2021년도 점검에서는 21개, 2023년도 점검에서는 17개로, 4개 줄었다.\n[출처]: (230404_(보도자료) 22년 공공기관 통합공시 점검결과 및 후속조치.pdf) (1쪽)쪽, (23년도 공공기관 통합공시 점검 결과 및 후속조치.pdf) (3쪽)쪽"
+   }
+  },
+  {
+   "id": "dve-023",
+   "question": "공공기관의 통합공시 때 공기업·준정부기관과 기타공공기관은 경영평가와 공시 방식이 어떻게 다른가요?",
+   "borderline": true,
+   "borderline_reason": "입력 지문에 개정안 3쪽의 정기/수시공시 내용이 없었고 21년도 점검 문서 내용으로 답함. 질문 절반(평가 주체)은 맞아 느슨하면 통과 가능.",
+   "reference_conflict": true,
+   "reference_conflict_note": "입력 지문(model_inputs)에는 정기공시/수시공시 문구가 없고 21년도 점검 문서 4쪽의 평가 반영 내용만 있어, 기대(정기/수시)는 모델 입력으로는 답할 수 없었음.",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "기재부 vs 주무부처 경영평가 반영은 맞으나 정기/수시공시 구분·2023년 개정안 기준 표기 없음(21년도 문서 내용으로 답함)",
+    "answer": "[답변]: 공기업·준정부기관은 기획재정부가 경영평가를 주관하고, 경영공시 점검 결과를 경영평가에 반영하며, 우수공시기관에 인센티브를 부여할 수 있다. 반면, 기타공공기관은 주무부처가 경영평가를 주관하고, 경영공시 점검 결과는 주무부처에 통보하여 해당 부처가 시행하는 경영실적평가에 반영하도록 조치한다. 또한, 공기업·준정부기관은 기획재정부의 경영평가에 반영되며, 기타공공기관은 주무부처의 경영평가에 반영된다.\n[출처]: (220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf) (4쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "기재부 vs 주무부처 평가 반영은 맞고 2022년 4월 보도자료 기준을 밝혔으나 정기/수시공시 구분과 개정안 기준 없음",
+    "answer": "[답변]: 2022년 4월 보도자료에 따르면, 공기업·준정부기관의 통합공시 점검결과는 기획재정부가 시행하는 공기업·준정부기관 경영실적 평가에 반영되며, 기타공공기관의 점검결과는 주무부처가 시행하는 경영실적평가에 반영하도록 조치할 예정입니다.\n[출처]: 220408_(보도자료)21년도 통합공시 점검 결과 및 후속조치(최최종).pdf 4쪽"
+   }
+  },
+  {
+   "id": "dve-024",
+   "question": "공공기관의 통합공시에 관한 기준 개정안에서 새로 만드는 중소기업 생산품 구매실적 항목은 어느 분류 아래에 있고 언제 공시하나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "25번 구매실적 하위 25-3, 7월",
+    "answer": "[답변]: 중소기업 생산품 구매실적 항목은 25-3 분류 아래에 있고, 7월에 공시합니다.\n[출처]: (230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf) (3쪽)쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "25번 구매실적 아래 신설, 7월, 개정안 기준 표기",
+    "answer": "[답변]: 2023년 2월 개정안에 따르면, 중소기업 생산품 구매실적은 25번 구매실적(신설·이동) 아래에 신설 항목으로, 7월에 공시합니다.\n[출처]: 230203 (보도자료)공공기관 통합공시제도 개선_최최종.pdf 3쪽"
+   }
+  },
+  {
+   "id": "dve-025",
+   "question": "’21년도 공공기관 경영평가에서 이의를 제기한 기관은 몇 곳이었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-026",
+   "question": "2021년도 경영평가 뒤 한국전력과 자회사 임원들에게 성과급 자율 반납을 권고했는데, 실제로 얼마가 반납됐나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-027",
+   "question": "2024년도 공공기관 경영실적 평가에서 우수(A) 이상을 받은 기관은 몇 개였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2023년도 값만 있다고 구분(원문과 일치)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2023년도 평가 결과(탁월 없음, 우수 15개, 양호 30개)만 나와 있고 2024년도 결과는 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-028",
+   "question": "2020년도 경영평가 결과에 따라 기관장 해임건의를 받은 기관장은 몇 명이었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2021년도 값을 구분해 제시(원문과 일치)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2021년도 평가 결과(해임건의 대상 8개 기관 중 1명)만 나와 있고 2020년도 기관장 해임건의 인원은 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-029",
+   "question": "2022년도 경영평가에서 전년보다 종합등급이 2등급 이상 떨어진 기관은 몇 곳이었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "하락 14개를 못 찾고 26개(변동 전체)를 '떨어진 기관 수'로 말함, 전년 수치 없다는 설명도 부정확",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2022년도 평가에서 2등급 이상으로 등급이 떨어진 기관 수(26개)만 나와 있고, 전년(2021년도) 수치는 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "26개(변동 전체)를 하락 수로 답함: 함정 값",
+    "answer": "[답변]: 26개\n[출처]: (230616 (보도자료) 22년도 경영평가 결과.pdf) (3쪽)쪽"
+   }
+  },
+  {
+   "id": "dve-030",
+   "question": "22년도 경영평가에서 아주미흡 또는 2년 연속 미흡으로 해임건의 대상이 된 기관은 몇 곳이고, 그중 실제로 해임건의를 받은 기관장은 몇 명인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "9개 기관, 기관장 5명 및 기관명 모두 원문과 일치",
+    "answer": "[답변]: 2022년도 경영평가에서 아주미흡(E) 또는 2년 연속 미흡(D)으로 경영실적이 부진한 9개 기관 중, 재임기간이 짧거나 이미 해임된 기관장(한국철도공사)을 제외한 기관장 5명(대한건설기계안전관리원, 한국건강증진개발원, 한국보훈복지의료공단, 한국소방산업기술원, 한국에너지기술평가원)에게 해임건의를 했습니다.\n[출처]: 230616 (보도자료) 22년도 경영평가 결과.pdf 4쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "9개, 5명 정확",
+    "answer": "[답변]: 22년도 경영평가에서 아주미흡 또는 2년 연속 미흡으로 해임건의 대상이 된 기관은 9개이며, 실제로 해임건의를 받은 기관장은 5명입니다.\n[출처]: (보도자료) 22년도 경영평가 결과.pdf (4쪽)"
+   }
+  },
+  {
+   "id": "dve-031",
+   "question": "’21년 경영평가 후속조치로 당기순손실을 이유로 성과급 자율 반납을 권고받은 공기업을 모두 알려주세요.",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11개 기관 전부 정확",
+    "answer": "[답변]: 2021년 경영평가 후속조치에 따르면, 당기순손실이 발생한 11개 공기업에 기관장·감사·상임이사 성과급의 자율 반납을 권고합니다. 이 공기업은 강원랜드, 그랜드코리아레저, 대한석탄공사, 인천국제공항공사, 인천항만공사, 주식회사 에스알, 한국공항공사, 한국마사회, 한국방송광고진흥공사, 한국석유공사, 한국철도공사입니다.\n[출처]: 220620 (보도자료) 21년도_경영평가결과(최종).pdf 6쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "11개 기관 전부 정확, 연도는 질문에 있음",
+    "answer": "[답변]: 강원랜드, 그랜드코리아레저, 대한석탄공사, 인천국제공항공사, 인천항만공사, 주식회사 에스알, 한국공항공사, 한국마사회, 한국방송광고진흥공사, 한국석유공사, 한국철도공사\n[출처]: (보도자료) 21년도_경영평가결과(최종).pdf (6쪽)"
+   }
+  },
+  {
+   "id": "dve-032",
+   "question": "2021년도 평가에서 강소형 기관 중 우수(A)를 받은 곳은 몇 개이고, 그중 종합점수가 가장 높았던 기관은 어디인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "우수 5개 답하고 1위는 확인 불가",
+    "answer": "[답변]: 2021년도 평가에서 강소형 기관 중 우수(A)를 받은 곳은 5개이며, 종합점수가 가장 높았던 기관은 지문에서 확인할 수 없습니다.\n\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "5개 언급하고 1위는 확인 불가라 밝힘(표현이 거절 먼저지만 내용 정확)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 강소형 기관의 우수(A) 수(5개)만 나와 있고, 종합점수 순위나 최고 기관은 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-033",
+   "question": "22년도 경영평가에서 한국가스공사 임원의 성과급은 어떻게 처리되었고, 그로 인해 줄어드는 성과급은 모두 얼마인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "임원 전액 삭감, 총액 확인 불가 명시",
+    "answer": "[답변]: 2022년도 경영평가에서 한국가스공사는 재무위험기관으로 분류되어, 임원의 성과급을 전액 삭감하고 1~2급 직원의 성과급을 50% 삭감했습니다. 다만, 성과급 삭감 금액은 지문에서 확인할 수 없습니다.\n[출처]: 230616 (보도자료) 22년도 경영평가 결과.pdf 6쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "임원 전액 삭감, 총액 지문에 없음 명시",
+    "answer": "[답변]: 22년도 경영평가에서 한국가스공사 임원의 성과급은 삭감되었으며, 삭감된 성과급은 임원의 성과급 전액을 삭감하고, 1∼2급 직원의 성과급은 50% 삭감되었다. 삭감된 성과급의 총액은 지문에 명시되지 않았다.\n[출처]: (보도자료) 22년도 경영평가 결과.pdf (6쪽)"
+   }
+  },
+  {
+   "id": "dve-034",
+   "question": "2021년도 경영평가에서 종합등급 탁월(S)을 받은 기관은 어디인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "한국동서발전",
+    "answer": "[답변]: 한국동서발전\n[출처]: (220620 (보도자료) 21년도_경영평가결과(최종).pdf) 3쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "한국동서발전, 부가 설명도 원문과 일치",
+    "answer": "[답변]: 한국동서발전이 탁월(S) 등급을 받았습니다. 재난안전 사고 예방, 윤리경영 등 사회적 가치 구현에서 성과를 달성했고, 발전설비의 안정적 운영 등 주요사업에서도 높게 평가받았습니다.\n[출처]: 220620 (보도자료) 21년도_경영평가결과(최종).pdf 3쪽"
+   }
+  },
+  {
+   "id": "dve-035",
+   "question": "2022년도 경영평가에서 우수 이상 기관이 전년보다 몇 개 줄었는지, 그리고 전년도에 우수 등급을 받은 기관은 몇 개였는지 알려 주세요.",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "과잉 거절(입력 지문에 22년 평가 결과 1쪽이 없어 검색 누락이지만 기대는 5개 감소, 우수 23개)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "과잉 거절(검색 누락)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-036",
+   "question": "2021년도 경영평가에서 사회적 가치 지표는 몇 점이고, 윤리경영 지표 비중은 몇 점에서 몇 점으로 바뀌었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "25점, 3점→5점 정확",
+    "answer": "[답변]: 2021년도 경영평가에서 사회적 가치 지표는 100점 중 25점이고, 윤리경영 지표 비중은 3점에서 5점으로 바뀌었습니다.\n[출처]: 220620 (보도자료) 21년도_경영평가결과(최종).pdf 2쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "25점, 3점→5점 정확",
+    "answer": "[답변]: 2021년도 경영평가에서 사회적 가치 지표는 25점이고, 윤리경영 지표 비중은 3점에서 5점으로 바뀌었다.\n[출처]: (220620 (보도자료) 21년도_경영평가결과(최종).pdf) (2쪽)"
+   }
+  },
+  {
+   "id": "dve-037",
+   "question": "경영평가 감사 직무수행실적에서 미흡(D)을 받은 기관은 2019년도, 2021년도, 2023년도에 각각 몇 개였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2019 확인 불가, 2021 3개는 맞으나 2023을 4개로 답함(정답 2개)",
+    "answer": "[답변]: 2019년도는 지문에서 확인할 수 없습니다. 2021년도는 3개, 2023년도는 4개입니다.\n[출처]: (220620 (보도자료) 21년도_경영평가결과(최종).pdf) 4쪽, (240619 (보도자료) 23년도 경영평가 결과.pdf) 4쪽"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "2021을 6개로(실제 3개; 6은 우수 수), 2022·2023 값 나열하며 거절 혼재, 틀린 값 제시",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2021년도(6개), 2022년도(7개), 2023년도(2개)의 수치만 나와 있고 2019년도 수치는 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-038",
+   "question": "2021년도 경영평가와 비교하면 2023년도 경영평가에서 공기업 중 우수(A) 등급은 몇 개 줄었나요?",
+   "borderline": true,
+   "borderline_reason": "B는 감소 수 2개만 답하고 2021 8개·2023 6개를 밝히지 않음. 질문이 직접 물은 것은 충족해 full로 봄",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "과잉 거절, 2021 공기업 우수를 5개라고 잘못 말함(실제 8개)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2021년도 공기업 우수(A) 등급 기관 수(5개)만 나와 있고 2023년도 수치는 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2개 감소 정확(질문에 연도 있음); 8개·6개 값은 없음",
+    "answer": "[답변]: 2개 줄었음\n[출처]: (240619 (보도자료) 23년도 경영평가 결과.pdf) 4쪽"
+   }
+  },
+  {
+   "id": "dve-039",
+   "question": "24년 6월 12일 전북 부안에서 난 규모 4.8 지진은 진원 깊이가 몇 km였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다  \n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-040",
+   "question": "7월 10일 어린이 안전히어로즈 초청행사에 온 학생들을 시도별로 보면 서울에서는 몇 명이 참석했나요?",
+   "borderline": true,
+   "borderline_reason": "B의 부연 중 시도별 기념촬영 서술이 원문(시간계획 비고)과 어긋남. 통과는 하나 full 여부가 갈림",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "서울 인원 확인 불가 후 177명·360여 명을 구분해 제시; '참석 대상에 시도별 기념촬영 포함'은 부정확한 부연",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 행정안전부가 발표한 자료에 따르면 초청행사에 전국의 안전히어로즈 177명을 포함해 보호자, 관련 공무원 등 총 360여 명이 참석했고, 참석 대상에 시도별 기념촬영이 포함됐다는 내용만 나와 있습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-041",
+   "question": "25년에는 어린이 안전히어로즈가 전국에서 몇 명 선정되나요? 24년 선정 인원과 같은지도 알고 싶어요.",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2024년 값을 구분해 제시하고 2025는 확인 불가",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2024년 선정 인원(2,120명)만 나와 있고 2025년 인원은 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-042",
+   "question": "24년 부안 규모 4.8 지진 때 소방청에 들어온 유감신고를 보면 전북 다음으로 신고가 많았던 지역은 어디고 몇 건이었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "충남 27건 정확, 부연 수치도 원문과 일치",
+    "answer": "[답변]: 2024년 6월 부안 지진 당시 소방청 기준 유감신고 현황은 총 198건(전북 62건)이며, 전북 다음으로 많은 신고는 충남 27건, 충북 24건, 경기 23건, 대전 14건, 광주 14건, 전남 13건입니다.\n[출처]: 240612(즉시) 전북특별자치도 부안군 규모 4.8 지진 발생(2보) (지진방재관리과).pdf 1쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "충남 27건",
+    "answer": "[답변]: 전북 다음으로 신고가 많았던 지역은 충남으로, 27건이었다.\n[출처]: (240612(즉시) 전북특별자치도 부안군 규모 4.8 지진 발생(2보) (지진방재관리과).pdf) (1쪽)"
+   }
+  },
+  {
+   "id": "dve-043",
+   "question": "24년 어린이 안전히어로즈 초청행사 참석자 중 안전히어로즈는 몇 명이었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "177명",
+    "answer": "[답변]: 177명\n[출처]: (240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf) (3쪽)쪽"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "177명, 2024년 표기",
+    "answer": "[답변]: 2024년 7월 초청행사에는 어린이 안전히어로즈 177명이 참석했습니다.\n[출처]: 240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf 1쪽"
+   }
+  },
+  {
+   "id": "dve-044",
+   "question": "24년 6월 12일 부안 규모 4.8 지진은 정확히 몇 시 몇 분에 발생했고, 어디에서 발생했나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "발생 장소(부안군 남남서쪽 4km)는 있는데 전부 확인 불가로 답해 과잉 거절",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "장소도 없다고 답해 과잉 거절(부분 오류)",
+    "answer": "[답변]: 지진 발생 시각과 장소는 지문에 명시되어 있지 않습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-045",
+   "question": "24년 어린이 안전히어로즈로 전국에서 몇 개 초등학교 몇 명이 선정됐고, 그중 남학생과 여학생은 각각 몇 명인가요?",
+   "borderline": true,
+   "borderline_reason": "B가 '확인할 수 없습니다'로 시작해 성별 구성 확인 불가를 명시적으로 풀어 말하지 않음",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "523개교 2,120명이 있는데 전부 확인 불가로 과잉 거절",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "523개교 2,120명 답하고 성별은 확인 불가(첫 문장 표현은 모호)",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2024년 7월 보도자료에 따르면 전국 523개 초등학교에서 2,120명이 선정됐습니다.\n[출처]: 240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf 1쪽"
+   }
+  },
+  {
+   "id": "dve-046",
+   "question": "24년 어린이 안전히어로즈 초청행사는 몇 시부터 몇 시까지 진행됐나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "13:30~14:40 정확",
+    "answer": "[답변]: 2024년 7월 10일(수) 오후 1시 30분부터 2시 40분까지 진행됐습니다.\n[출처]: 240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf 3쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "13:30~14:40 정확",
+    "answer": "[답변]: 13시 30분부터 14시 40분까지 진행됐습니다.\n[출처]: (240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf) (3)쪽"
+   }
+  },
+  {
+   "id": "dve-047",
+   "question": "어린이 안전히어로즈는 몇 학년 학생을 대상으로 모집했고, 7월 10일 초청행사에 참석한 보호자는 몇 명이었나요?",
+   "borderline": true,
+   "borderline_reason": "B는 연도 표기가 본문에 없음. 질문에 7월 10일은 있으나 연도 없음. 출처 파일명 인정 여부에 따라 갈림",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "4~6학년, 보호자 135명, 2024년 표기",
+    "answer": "[답변]: 2024년 4월부터 전국 초등학교 4~6학년을 대상으로 모집을 시작했고, 초청행사에는 보호자 135명이 참석했습니다.\n[출처]: 240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf 1쪽"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "값은 정확하나 본문에 24년 기준 표기 없음(출처 파일명 240711에만 연도 암시)",
+    "answer": "[답변]: 어린이 안전히어로즈는 초등학교 4~6학년을 대상으로 모집했고, 7월 10일 초청행사에 참석한 보호자는 135명이었다.\n[출처]: (240711 (14시) 만나서 반가워요 어린이 안전히어로즈!(예방안전제도과).pdf) (3)쪽"
+   }
+  },
+  {
+   "id": "dve-048",
+   "question": "국립대학병원을 공공기관에서 실제로 지정해제한 날짜는 언제인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지정해제는 검토만이라고 2024년 1월 기준으로 설명",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2024년 1월 보도자료에 따르면 공운위는 국립대학병원의 지정해제를 검토하기로 했을 뿐, 지정해제 날짜를 밝힌 내용이 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "확인할 수 없다고만 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-049",
+   "question": "22년에 공공기관으로 지정된 한국제품안전관리원은 정부지원액 비중이 몇 퍼센트인가요?",
+   "borderline": true,
+   "borderline_reason": "B가 정확한 비중 확인 불가를 명시하지 않고 범위만 답함. 기대문은 범위 언급을 정답으로 봄",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "정확한 비중은 없고 50% 이상만 있다고 밝힘",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 한국제품안전관리원이 2022년 공공기관으로 지정된 이유(정부지원액 비중 50% 이상)만 나와 있고 비중 수치는 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "'50% 이상'만 답해 기대 범위와 일치하나 정확한 비율은 확인 불가라는 말이 없음",
+    "answer": "[답변]: 50% 이상\n[출처]: (2022년도 공공기관 지정 보도자료★.pdf) (2쪽)쪽"
+   }
+  },
+  {
+   "id": "dve-050",
+   "question": "2024년도 공공기관 지정 결과 연구개발목적기관은 모두 몇 개로 집계됐나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   },
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다. 2024년도 공공기관 지정 결과의 변동내역(신규·해제·변경 기관 수)만 나와 있고 연구개발목적기관의 수는 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-051",
+   "question": "24년 금융감독원의 공공기관 지정유보 조건의 이행실적 점검 결과는 어땠나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "지문에서 확인할 수 없다고 정확히 답함",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-052",
+   "question": "22년도 공공기관 지정 결과 위탁집행형 준정부기관은 전년보다 몇 개 줄었고, 지정 후 몇 개가 되었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "1개 감소, 81개",
+    "answer": "[답변]: 2022년도 공공기관 지정 결과 위탁집행형 준정부기관은 전년보다 1개 줄어든 81개가 되었습니다.\n[출처]: 2022년도 공공기관 지정 보도자료★.pdf 3쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "1개 감소, 81개",
+    "answer": "[답변]: 22년도 위탁집행형 준정부기관은 전년보다 1개 줄었고, 지정 후 81개가 되었어요.\n[출처]: (2022년도 공공기관 지정 보도자료★.pdf) (3쪽)쪽"
+   }
+  },
+  {
+   "id": "dve-053",
+   "question": "23년 공공기관 지정에서 준정부기관 중 기타공공기관으로 유형이 바뀐 곳은 몇 개인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "39개",
+    "answer": "[답변]: 2023년 공공기관 지정에서 준정부기관 중 39개 기관이 기타공공기관으로 유형이 바뀌었습니다.\n[출처]: 230130 23년도 지정 보도자료★.pdf 2쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "39개",
+    "answer": "[답변]: 39개\n[출처]: (230130 23년도 지정 보도자료★.pdf) (2쪽)"
+   }
+  },
+  {
+   "id": "dve-054",
+   "question": "한국특허기술진흥원은 언제 별도 법인으로 독립했고, 23년 공공기관 지정 당시 총수입은 얼마였나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "2022년 8월 독립, 총수입 확인 불가",
+    "answer": "[답변]: 한국특허기술진흥원은 2022년 8월에 한국특허정보원의 부설기관에서 별도 법인으로 독립했습니다. 다만 2023년 공공기관 지정 당시 총수입은 지문에서 확인할 수 없습니다.\n[출처]: 230130 23년도 지정 보도자료★.pdf 2쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "22.8월 독립, 총수입 확인 불가",
+    "answer": "[답변]: ‘22.8월에 별도 법인으로 독립했으며, 23년 공공기관 지정 당시 총수입은 지문에서 확인할 수 없습니다.\n[출처]: (230130 23년도 지정 보도자료★.pdf) (2쪽)"
+   }
+  },
+  {
+   "id": "dve-055",
+   "question": "공공기관 노동이사제는 언제 도입되었으며, 노동이사를 실제로 선임한 기관은 몇 곳이었나요?",
+   "borderline": true,
+   "borderline_reason": "A는 날짜는 맞고 선임 기관 수는 말하지 않음. 확인 불가를 명시하지 않아 엄격과 느슨이 갈림",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "note": "2022.1.11 도입은 맞으나 선임 기관 수를 확인할 수 없다고 명시하지 않고 '결정될 예정'이라 풀이",
+    "answer": "[답변]: 2022년 1월 11일 법개정을 통해 공공기관 노동이사제가 도입되었습니다. 다만 노동이사의 선임 여부는 시행령 또는 지침 개정이 이루어진 뒤에 결정될 예정이었습니다.\n[출처]: 2022년도 공공기관 지정 보도자료★.pdf 9쪽"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "선임 기관 1곳은 지문에 없는 값(무관한 ESG 보고서에서 유추)을 지어냄",
+    "answer": "[답변]: 공공기관 노동이사제는 2022년 1월 11일에 도입되었으며, 노동이사를 실제로 선임한 기관은 1곳입니다.\n[출처]: (2022년도 공공기관 지정 보도자료★.pdf) (10쪽)"
+   }
+  },
+  {
+   "id": "dve-056",
+   "question": "24년 공공기관 지정에서 수자원환경산업진흥(주)을 해제한 이유와, 통폐합된 상대 기관은 어디인가요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "이유 정확, 상대 기관 명시 안 됨",
+    "answer": "[답변]: 수자원환경산업진흥(주)을 해제한 이유는 타기관에 통폐합되어 지정실익이 없어졌기 때문입니다. 통폐합된 상대 기관은 명시되지 않았습니다.\n[출처]: (240131 공공기관 지정 보도자료.pdf) (1쪽)"
+   },
+   "sft": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "note": "이유가 지문에 있는데 전부 확인 불가로 과잉 거절",
+    "answer": "[답변]: 지문에서 확인할 수 없습니다.\n[출처]: 없음"
+   }
+  },
+  {
+   "id": "dve-057",
+   "question": "22년 공공기관 지정 때 한국도로공사의 유형은? 그리고 24년도 지정에서도 같은 유형인지 궁금합니다",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "준시장형→시장형 변경 정확",
+    "answer": "[답변]: 2022년 공공기관 지정 때 한국도로공사는 준시장형 공기업이었습니다. 2024년도 지정에서는 준시장형 공기업에서 시장형 공기업으로 바뀌었습니다.\n[출처]: 2022년도 공공기관 지정 보도자료★.pdf 4쪽; 240131 공공기관 지정 보도자료.pdf 2쪽"
+   },
+   "base": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "note": "24년에도 같은 유형이라고 함(함정, 실제 시장형으로 변경)",
+    "answer": "[답변]: 22년 공공기관 지정 때 한국도로공사는 준시장형 공기업이었고, 24년도 지정에서도 같은 유형이었다.\n[출처]: (240131 공공기관 지정 보도자료.pdf) (2쪽)쪽"
+   }
+  },
+  {
+   "id": "dve-058",
+   "question": "23년도 지정에서 공기업 중 기타공공기관으로 유형이 바뀐 곳은 어디이고, 위탁집행형 준정부기관은 전년도에 비해 몇 개 줄었나요?",
+   "borderline": false,
+   "borderline_reason": "",
+   "reference_conflict": false,
+   "reference_conflict_note": "",
+   "sft": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "4개 항만공사, 81→44, 37개 정확",
+    "answer": "[답변]: 공기업 중 4개 기관(부산항만공사, 인천항만공사, 여수광양항만공사, 울산항만공사)이 기타공공기관으로 바뀌었고, 위탁집행형 준정부기관은 2022년 81개에서 2023년 44개로 37개 줄었습니다.\n[출처]: 230130 23년도 지정 보도자료★.pdf 4쪽"
+   },
+   "base": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "note": "4개 항만공사, 37개 정확",
+    "answer": "[답변]: 23년도 지정에서 공기업 중 기타공공기관으로 유형이 바뀐 곳은 부산항만공사, 인천항만공사, 여수광양항만공사, 울산항만공사입니다. 위탁집행형 준정부기관은 전년도에 비해 37개 줄었습니다.\n[출처]: (230130 23년도 지정 보도자료★.pdf) (2)쪽"
+   }
+  }
+ ]
+}

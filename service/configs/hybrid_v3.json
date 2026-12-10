@@ -1,0 +1,53 @@
+{
+  "name": "service_hybrid_v3",
+  "note": "KoRAG 행정 v3 서비스 구성(D64·D65·D66): 쪽 단위 하이브리드 검색(BM25 + KURE-v1, RRF) → 순위대로 입력 3,712토큰까지 채움 → 프롬프트 v3 → 팀 Endpoint. 출처는 코드가 답변과 입력 쪽을 맞춰 정한다(citation.py). 평가 입력(107_make_v3_eval_inputs.py)과 같은 방식.",
+  "project_root": "..",
+  "dataset": "korag_admin",
+  "adapter": {
+    "text_field": "text",
+    "corpus_path": "../data/source/corpus_pages.jsonl"
+  },
+  "chunking": {
+    "strategy": "whole"
+  },
+  "retriever": {
+    "type": "hybrid",
+    "rrf_k": 60,
+    "candidates": 50,
+    "retrievers": [
+      {
+        "type": "bm25",
+        "index_title": true
+      },
+      {
+        "type": "dense",
+        "key": "kure",
+        "cache_dir": "../data/results/common"
+      }
+    ]
+  },
+  "retrieve_k": 60,
+  "context": {
+    "max_input_tokens": 3712,
+    "reserve_tokens": 150,
+    "max_pages": 99,
+    "counter": {
+      "type": "approx",
+      "tokens_per_char": 0.95
+    }
+  },
+  "prompt": {
+    "version": "v3"
+  },
+  "generator": {
+    "type": "vllm_chat",
+    "url_env": "HF_ENDPOINT_URL",
+    "token_env": "HF_TOKEN",
+    "model_env": "SERVICE_MODEL",
+    "default_model": "qwen3-14b-base",
+    "max_tokens": 384
+  },
+  "tracer": {
+    "type": "null"
+  }
+}

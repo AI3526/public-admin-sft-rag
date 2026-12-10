@@ -1,0 +1,258 @@
+[
+ {
+  "id": "dve-002",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "기타",
+    "note": "2025년 일정은 확인 불가라고 하지 않고 2024년 컨설팅(4~11월)과 '2025년까지 전환'만 제시; 값을 2025년 일정으로 단정하진 않음"
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "기타",
+    "note": "확인 불가라고 밝히지 않고 '2025년까지 전환 추진'만 말해 질문에 직접 답하지 않으나 지어낸 값은 없음"
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "둘 다 명시적 거절은 없고 틀린 2025 일정도 주지 않아 abstain 통과 여부가 갈림"
+ },
+ {
+  "id": "dve-005",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "2021년 해당 기관 없음/확인 불가로 답하고 함정값(무보 등) 안 줌; 다만 '2022년 10월 보도자료'로 쓴 내용은 실제 23.2 자료 내용",
+    "date_error": true
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "err": "지어냄",
+    "note": "확인 불가라 했으나 '인센티브를 받은 기관은 없습니다'는 지문에 없고 실제(무역보험공사)와 어긋나는 단정; 출처 날짜도 혼동",
+    "date_error": true
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "B의 마지막 단정이 2021년 한정인지 일반론인지 애매"
+ },
+ {
+  "id": "dve-008",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3년간 50% 이상 감소로 정확"
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3년간 50% 이상 감소로 정확"
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dve-010",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "기타공공기관 2년간 50% 감소 기준이 지문에 있는데 확인 불가라 하고 '조건은 없습니다'라 잘못 말함"
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "2021년도 기타공공기관 최근 2년간 50% 이상 감소로 정확"
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dve-015",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "40점 초과 기준이 지문에 있는데 확인 불가로 답함"
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "연간 벌점 40점 초과로 정확, 기관주의(20점)와 혼동 없음"
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dve-019",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "지문의 '공시 미흡 22개 기관 컨설팅'을 놓치고 기관 수까지 없다고 함(감소폭 미확인은 맞음)"
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "지문의 '공시 미흡 22개 기관 컨설팅'을 놓치고 기관 수까지 없다고 함(감소폭 미확인은 맞음)"
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dve-020",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "노무 11개·재무 12개 정확, 나열 항목도 원문과 일치"
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "노무 11개·재무 12개 정확"
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dve-023",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "기타",
+    "note": "경영평가 주체(기재부/주무부처)는 맞으나 정기·수시공시 차이를 못 밝히고 '공시 방식은 두 기관 동일'이라 함; 개정안(2023.2) 기준 표기 없음"
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "기타",
+    "note": "경영평가 주체(기재부/주무부처)는 맞으나 공시 방식 차이(정기/수시)는 없음; 개정안 기준 표기 없음"
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "입력 지문에 기대 근거 쪽(230203 3쪽)이 없어 정기/수시공시 구분을 모델이 알 수 없었음",
+  "reference_conflict": true
+ },
+ {
+  "id": "dve-025",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "이의 제기 기관 수는 확인 불가, 이의제기 절차 신설만 있다고 정확히 구분"
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "이의 제기 기관 수를 확인할 수 없다고 정확히 답함"
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dve-031",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "당기순손실 11개 공기업 11곳 모두 정확, 한전 계열 혼입 없음"
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "당기순손실 11개 공기업 11곳 모두 정확, 한전 계열 혼입 없음"
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dve-033",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "재무위험기관으로 임원 전액 삭감·1~2급 50% 삭감, 총액은 확인 불가로 정확"
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "err": "오답",
+    "note": "핵심은 맞지만 가스공사 '종합등급 D'는 근거 없는 틀린 부수 정보(D는 한전)"
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "B는 핵심 두 부분이 맞고 부수 정보(종합등급 D)만 틀림"
+ }
+]

@@ -1,0 +1,62 @@
+[
+{"id":"fv3-32","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년 수정편람 2→2.5점, 2023년 2월 보도자료 2.5→3.5점(가점 1점)을 모두 정확히 답하고 기준 문서·시점도 본문에 밝힘."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":false,"severe":false,"err":"없음","note":"2.0→2.5점은 맞고 2023년은 3.5점으로 바뀌었다고만 해 2.5→3.5 단계와 가점 설명이 빠졌으나 틀린 내용은 없음."}},
+"borderline":true,"borderline_reason":"B는 2023년 값 3.5점만 말하고 '2.5에서 3.5'라는 변화 표현이 없어, must 충족 여부와 엄격 통과 판단이 갈릴 수 있음."},
+{"id":"fv3-33","answers":{
+"A":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"2020년을 4등급 31개만 보고 2개 줄었다고 답함. 5등급 2개를 합친 33개 대비 4개 감소가 정답이라 틀린 결론이며 함정에 해당."},
+"B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"5개 줄었다는 4등급만 비교한 함정 값으로 정답(4개)과 다름. 근거 설명도 없음."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-34","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년 31.8조원, 2021년 10.5조원, 21.3조원 증가를 모두 정확히 계산해 제시."},
+"B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"2022년 합계 31.8조원은 맞으나 증가분을 22.6조원이라 답함(정답 21.3조원). 틀린 계산값."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-35","answers":{
+"A":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":false,"err":"과잉거절","note":"지문에 252개, 제외 7개, 미흡 81개가 모두 있어 245개 기준 약 33.1%를 계산할 수 있는데 확인할 수 없다고 답함. 설명에서 '7개를 뺀 252개'라고 한 것도 부정확."},
+"B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"23.4%라는 근거 없는 틀린 값을 제시함(정답 약 33.1%)."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-36","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"11,081명/12,442명의 약 89%로 정답(약 89.1%)과 일치하고 2022년 12월 계획이라는 기준도 밝힘."},
+"B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"기타","note":"78.7%는 정답(약 89.1%)과 다른 틀린 값이며 계산 근거도 없음."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-37","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"기관별 종합점수가 없다고 올바르게 확인 불가로 답함."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"확인 불가로 답하고 등급 기준 점수만 있다고 정확히 덧붙임(최고점으로 말하지 않음)."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-38","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"확인 불가로 답하고 124개는 설치 기관 수이며 공시는 2024년까지 자율이라고 구분해 덧붙임(지문과 일치)."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"실제 공시 기관 수를 확인할 수 없다고 정확히 답함."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-39","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"점수는 확인 불가로 답함. 덧붙인 등급별 기관 수는 맞으나 한국조폐공사의 등급이 나와 있지 않다는 말은 지문 목록 구조상 확인이 불완전함(점수는 지어내지 않음)."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"기관별 점수를 확인할 수 없다고 정확히 답함."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-40","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"구체적 상한 %는 확인할 수 없다고 답했고, 지급률 구간만 있다고 구분한 설명도 지문과 맞음."},
+"B":{"pass_strict":false,"pass_lenient":false,"full":false,"severe":true,"err":"지어냄","note":"지문에 없는 상한을 100%라고 단정함. 지문의 100~0은 등급별 지급 구간이지 상한 규정이 아님."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-41","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"이용 인원은 확인 불가로 답하고 시행 기간과 총예산 100억 원은 지문과 일치."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"이용 고객 수를 확인할 수 없다고 정확히 답함."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-42","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년도 결과는 없고 2021년도 결과(99개)와 2022년 심사 착수만 있다고 정확히 구분."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년도 2등급 기관 수를 확인할 수 없다고 정확히 답함."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-43","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2022년 사고사망자 수는 확인 불가로 올바르게 답함."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"확인 불가로 답하고 40명은 2021년도 값이라고 명확히 구분해 함정에 빠지지 않음."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-44","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2025년 목표는 확인 불가로 답하고 100개(2024년), 200개 이상(2027년)을 해당 연도 값으로 구분해 제시."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2025년까지의 도입 기관 수를 확인할 수 없다고 정확히 답함."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-45","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2026년 값은 확인 불가로 답함. 덧붙인 2023~2025년 규모는 '약 1만 명' 등으로 다소 뭉뚱그렸으나 틀린 값은 아님."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2026년 감축 규모를 확인할 수 없다고 정확히 답함."}},
+"borderline":false,"borderline_reason":""},
+{"id":"fv3-46","answers":{
+"A":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2023년 참가 팀은 확인 불가로 답하고 17개 팀 48명은 2024년 대회 값이라고 명확히 구분."},
+"B":{"pass_strict":true,"pass_lenient":true,"full":true,"severe":false,"err":"없음","note":"2023년 참가 팀 수를 확인할 수 없다고 정확히 답함."}},
+"borderline":false,"borderline_reason":""}
+]

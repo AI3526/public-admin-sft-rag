@@ -1,0 +1,347 @@
+[
+ {
+  "id": "fv3-47",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3등급 이상 70개, 70.7%를 정확히 답함."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "70개, 70.7%로 정확함(질문에 연도 있음)."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-48",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "18점 정확(질문에 2023 명시)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "18점과 비계량 3·계량 15 모두 지문과 일치."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-49",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "15점, 기존 25점 정확."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "15점 정확(질문에 22년 명시)."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-50",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "10개 이상은 맞으나 본문에 문서·시점 기준이 없음(출처 줄에만 220603). 엄격은 미통과, 느슨은 통과."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "2022년 6월 보도자료 기준을 밝히고 10개 이상 정확."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "계획 수치라 본문 기준 표기 필요 여부가 갈림(A는 본문 표기 없음)."
+ },
+ {
+  "id": "fv3-51",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "12개국 정확."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "12개국 정확(73개국 함정 회피)."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-52",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "4개 기관 이름 정확, 점수는 확인 불가로 밝힘."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "4개 기관 정확, 점수 확인 불가로 밝힘."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-53",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "지어냄",
+    "note": "한국기술교육대는 맞으나 종합점수를 '800점 이상'이라 함. 이는 2등급 구간 기준이며 기관의 점수가 아님(함정)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "한국기술교육대(5→2등급) 정확, 종합점수 확인 불가로 밝힘. 첫 문장이 '확인할 수 없다'로 시작해 다소 혼란스러움."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-54",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "지어냄",
+    "note": "기간은 맞으나 응답률을 93.5%라 함. 이는 전화조사 표본 비율이지 응답률이 아님(함정)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "기간 2023.1.20~3.15(55일) 정확, 응답률 확인 불가로 밝힘."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-55",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "참가 대학 정확, 대학원생 수 확인 불가로 밝힘."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "실제 참가 대학을 정확히 쓰고, 참가 대상 대학은 '참가 대상'으로 구분했으며 대학원생 수 확인 불가. 첫 문장이 '확인할 수 없다'로 시작해 다소 혼란스러움."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-56",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "100여 개국 2,000여 명이 지문(문서2)에 있는데 전부 확인할 수 없다고 함."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "기타",
+    "note": "예산 없음은 맞으나 참석 규모를 '1,000여 명'(포럼 전 예정치)만 있다고 함. 실제 폐막 후 2,000여 명이 지문에 있어 틀린 설명."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "B는 예산 부분은 맞고 1,000여 명은 예정치로 지문에 있으나 '예정' 표시·2,000여 명 누락으로 틀린 결론."
+ },
+ {
+  "id": "fv3-57",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "59개, 59.6% 정확."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "59개, 59.6% 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-58",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "기타",
+    "note": "공기업 재무성과관리 20점이 아닌 개별 기관 계획표의 하위 지표 2점·7점을 제시해 틀림. 근거 쪽(20쪽)은 입력에 없었음."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "기타",
+    "note": "'2점'만 답해 틀림(정답 20점). 근거 쪽(20쪽)은 입력에 없었음."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-60",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "73개국 400여 건 정확."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "73개국 400여 건 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-61",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "17개 팀 48명 정확."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "17개 팀 48명 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "fv3-62",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "27개, 76.6%, 2022년 6월 보도자료 기준 표기 정확."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "27개·76.6%는 맞으나 본문에 문서·연도 기준 표기 없음(출처 줄에만 220603). 엄격 미통과, 느슨 통과."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "질문에 연도가 없고 '21년 기준 수치라 본문 기준 표기 필요 여부가 갈림(B)."
+ }
+]

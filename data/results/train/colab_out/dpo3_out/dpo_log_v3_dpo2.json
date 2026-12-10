@@ -1,0 +1,191 @@
+[
+ {
+  "step": 1,
+  "epoch": 1,
+  "loss": 0.7083319127559662,
+  "margin": -0.06595358582368742,
+  "acc": 0.0,
+  "chosen_logp_change": -0.0031498372554779053,
+  "rejected_logp_change": 0.06280374526977539
+ },
+ {
+  "step": 2,
+  "epoch": 1,
+  "loss": 0.6936067789793015,
+  "margin": 0.014994253093997649,
+  "acc": 0.25,
+  "chosen_logp_change": 0.029035668820142746,
+  "rejected_logp_change": 0.014041423797607422
+ },
+ {
+  "step": 3,
+  "epoch": 1,
+  "loss": 0.6366286873817444,
+  "margin": 0.4407243927319845,
+  "acc": 0.75,
+  "chosen_logp_change": 0.20377446711063385,
+  "rejected_logp_change": -0.23694992065429688
+ },
+ {
+  "step": 4,
+  "epoch": 1,
+  "loss": 0.5606094375252724,
+  "margin": 1.01139302055041,
+  "acc": 1.0,
+  "chosen_logp_change": -0.04110773839056492,
+  "rejected_logp_change": -1.0525007247924805
+ },
+ {
+  "step": 5,
+  "epoch": 1,
+  "loss": 0.5743193924427032,
+  "margin": 0.9519403303662936,
+  "acc": 1.0,
+  "chosen_logp_change": -0.08491969108581543,
+  "rejected_logp_change": -1.0368599891662598
+ },
+ {
+  "step": 6,
+  "epoch": 1,
+  "loss": 0.5180907770991325,
+  "margin": 1.43690886364008,
+  "acc": 1.0,
+  "chosen_logp_change": 0.008609369397163391,
+  "rejected_logp_change": -1.4282994270324707
+ },
+ {
+  "step": 7,
+  "epoch": 1,
+  "loss": 0.4468437433242798,
+  "margin": 2.0170106117924056,
+  "acc": 1.0,
+  "chosen_logp_change": 0.06452352181077003,
+  "rejected_logp_change": -1.9524869918823242
+ },
+ {
+  "step": 8,
+  "epoch": 1,
+  "loss": 0.36998350918293,
+  "margin": 2.774738445878029,
+  "acc": 1.0,
+  "chosen_logp_change": 0.06668857485055923,
+  "rejected_logp_change": -2.708049774169922
+ },
+ {
+  "step": 9,
+  "epoch": 1,
+  "loss": 0.3801807686686516,
+  "margin": 2.7367167671521506,
+  "acc": 1.0,
+  "chosen_logp_change": 0.1316015161573887,
+  "rejected_logp_change": -2.6051151752471924
+ },
+ {
+  "step": 10,
+  "epoch": 1,
+  "loss": 0.5323524102568626,
+  "margin": 1.271859462140128,
+  "acc": 1.0,
+  "chosen_logp_change": -0.04594871401786804,
+  "rejected_logp_change": -1.3178081512451172
+ },
+ {
+  "step": 11,
+  "epoch": 1,
+  "loss": 0.27889689430594444,
+  "margin": 3.897058467070262,
+  "acc": 1.0,
+  "chosen_logp_change": 0.1373828575015068,
+  "rejected_logp_change": -3.7596755027770996
+ },
+ {
+  "step": 12,
+  "epoch": 1,
+  "loss": 0.4106803350150585,
+  "margin": 2.563970610499382,
+  "acc": 1.0,
+  "chosen_logp_change": 0.05160132050514221,
+  "rejected_logp_change": -2.512369155883789
+ },
+ {
+  "step": 13,
+  "epoch": 1,
+  "loss": 0.40552904456853867,
+  "margin": 2.766677811741829,
+  "acc": 1.0,
+  "chosen_logp_change": 0.3339574933052063,
+  "rejected_logp_change": -2.432720184326172
+ },
+ {
+  "step": 14,
+  "epoch": 1,
+  "loss": 0.33474433794617653,
+  "margin": 3.452490717172623,
+  "acc": 1.0,
+  "chosen_logp_change": 0.03151443786919117,
+  "rejected_logp_change": -3.420976161956787
+ },
+ {
+  "step": 15,
+  "epoch": 1,
+  "loss": 0.29615556821227074,
+  "margin": 4.08722460269928,
+  "acc": 1.0,
+  "chosen_logp_change": 0.18904156982898712,
+  "rejected_logp_change": -3.8981828689575195
+ },
+ {
+  "step": 16,
+  "epoch": 1,
+  "loss": 0.40712926536798477,
+  "margin": 2.782514877617359,
+  "acc": 1.0,
+  "chosen_logp_change": 0.27257179096341133,
+  "rejected_logp_change": -2.5099430084228516
+ },
+ {
+  "step": 17,
+  "epoch": 1,
+  "loss": 0.21556157059967518,
+  "margin": 5.6938617924849195,
+  "acc": 1.0,
+  "chosen_logp_change": 0.09597629308700562,
+  "rejected_logp_change": -5.597885489463806
+ },
+ {
+  "step": 18,
+  "epoch": 1,
+  "loss": 0.28834857419133186,
+  "margin": 4.07032830019792,
+  "acc": 1.0,
+  "chosen_logp_change": 0.13992887921631336,
+  "rejected_logp_change": -3.930399179458618
+ },
+ {
+  "step": 19,
+  "epoch": 1,
+  "loss": 0.20548712834715843,
+  "margin": 5.417670706907909,
+  "acc": 1.0,
+  "chosen_logp_change": 0.3352004289627075,
+  "rejected_logp_change": -5.082469940185547
+ },
+ {
+  "step": 20,
+  "epoch": 1,
+  "loss": 0.2984389401972294,
+  "margin": 4.162931616107623,
+  "acc": 1.0,
+  "chosen_logp_change": 0.10320751648396254,
+  "rejected_logp_change": -4.059723854064941
+ },
+ {
+  "step": 21,
+  "epoch": 1,
+  "loss": 0.09816623106598854,
+  "margin": 7.670842011769613,
+  "acc": 1.0,
+  "chosen_logp_change": 0.35606031864881516,
+  "rejected_logp_change": -7.314781188964844
+ }
+]

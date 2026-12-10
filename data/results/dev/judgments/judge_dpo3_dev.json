@@ -1,0 +1,281 @@
+[
+ {
+  "id": "dv3-02",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "지문에 2026년 값이 있는데 확인할 수 없다고 하고 범위 값만 나열함."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "오답",
+    "note": "자산을 3조원으로 틀리게 말함(3.2조원), 23~27년 계획 값도 빠짐."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-04",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "기타",
+    "note": "2022년 8월 기준 원래 계획(34조원)만 말하고 수정계획 42.2조원 등은 없음(지문에도 수정계획 없음)."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "기타",
+    "note": "A와 같이 2022년 8월 기준 원래 계획만 말함, 수정계획 값 없음(지문에 없음)."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "입력 지문에 수정계획(42.2조원)이 없어 모델이 낡은 값 문서만 근거로 답할 수밖에 없었음; 기준상 낡은 값 함정."
+ },
+ {
+  "id": "dv3-05",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "원인은 정확하나 본문에 2022년도 표기 없음([출처] 파일명에만 있음)."
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": true,
+    "full": false,
+    "severe": true,
+    "err": "기타",
+    "note": "원인은 정확하나 보도자료 날짜를 2022년 4월로 틀리게 씀(실제 2023년 4월).",
+    "date_error": true
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "본문 연도 표기 없음(A) 대 보도자료 날짜 오기(B)."
+ },
+ {
+  "id": "dv3-08",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "1,197건에서 1,116건 감소로 정확, 81건 계산값은 없음."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "두 수치와 81건 감소 모두 정확."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-10",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "혁신형 중소기업 발굴·육성으로 정확(질문에 방안이 특정됨)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "정확하며 2023년 11월 보도자료 표기도 있음."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-11",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "인지도 35%(2023년)와 홍보 계획(뉴스레터·설명회·라디오)을 정확히 답함."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "인지도 35%와 홍보 계획을 정확히 답함."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-12",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": false,
+    "err": "과잉거절",
+    "note": "지문에 로고 의미가 있는데 확인할 수 없다고 답함."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "로고 의미 세 가지를 정확히 모두 답함."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-15",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "안정성·확장성·신속성 세 장점을 정확히 설명."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "세 장점을 정확히 설명."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-17",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "등급별 금액은 정확하나 총 10억원과 12월 지급은 말하지 않음."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "등급별 금액은 정확하나 총 10억원과 12월 지급은 말하지 않음."
+   }
+  },
+  "borderline": true,
+  "borderline_reason": "질문이 인센티브 전반을 물었으나 총액 10억원(핵심 critical)이 빠져 통과/완전 판단이 갈릴 수 있음."
+ },
+ {
+  "id": "dv3-18",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3개 유형과 예시가 지문과 일치(유형명 '컨설텅' 오타만 있음)."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": true,
+    "severe": false,
+    "err": "없음",
+    "note": "3개 유형과 예시가 지문과 일치(유형명 '컨설텡' 오타만 있음)."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-26",
+  "answers": {
+   "A": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "교사 1,400만 원이 700만 원의 2배임을 정확히 답함, 총무 500만·회장 200만 구분은 없음."
+   },
+   "B": {
+    "pass_strict": true,
+    "pass_lenient": true,
+    "full": false,
+    "severe": false,
+    "err": "없음",
+    "note": "교사 1,400만 원이 700만 원의 2배임을 정확히 답함, 500만·200만 구분은 없음."
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ },
+ {
+  "id": "dv3-28",
+  "answers": {
+   "A": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "오답",
+    "note": "교직원 100만 원 상한이 없고 공직유관단체 임직원에 총액 한도 없다고 잘못 말함, '2023년 4월 현재'는 근거 없음.",
+    "date_error": true
+   },
+   "B": {
+    "pass_strict": false,
+    "pass_lenient": false,
+    "full": false,
+    "severe": true,
+    "err": "오답",
+    "note": "공직유관단체 임직원을 시간당 100만 원으로 틀리게 말하고 과태료 누락, '2023년 7월 기준'은 근거 없음.",
+    "date_error": true
+   }
+  },
+  "borderline": false,
+  "borderline_reason": ""
+ }
+]

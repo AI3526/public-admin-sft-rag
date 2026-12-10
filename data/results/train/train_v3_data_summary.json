@@ -1,0 +1,39 @@
+{
+ "file": "train_sft_v3.jsonl",
+ "n": 210,
+ "kinds": {
+  "answerable": 154,
+  "정답쪽 못 넣음(제외)": 1,
+  "refusal_natural": 27,
+  "refusal_B": 7,
+  "edge_A": 7,
+  "edge_B": 5,
+  "edge_C": 6,
+  "edge_D": 5,
+  "엣지 제외(사용자 확정)": 1,
+  "점검 제외": 0,
+  "수동 제외": 1
+ },
+ "refusal": 46,
+ "refusal_rate": 0.219,
+ "dropped": [
+  [
+   "gold_not_fit",
+   22
+  ]
+ ],
+ "input_tokens": {
+  "median": 2757,
+  "p90": 2944,
+  "max": 3136,
+  "limit": 3712
+ },
+ "gold_position_in_input": {
+  "1": 127,
+  "2": 23,
+  "3": 4
+ },
+ "retrieval_docs": 63,
+ "final": true,
+ "draft_B": false
+}

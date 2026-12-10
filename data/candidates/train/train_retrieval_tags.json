@@ -1,0 +1,4245 @@
+{
+ "1-01": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "230104_시설장비 통합",
+    2
+   ],
+   [
+    "230104_시설장비 통합",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "230104_시설장비 통합",
+    2
+   ],
+   [
+    "231228 공공기관의 시",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-11": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240426 (석간) 기름",
+    2
+   ],
+   [
+    "240426 (석간) 기름",
+    6
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240426 (석간) 기름",
+    2
+   ],
+   [
+    "240426 (석간) 기름",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-07": {
+  "gold_rank": 3,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240709 (14시) 민",
+    8
+   ],
+   [
+    "240709 (14시) 민",
+    5
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240709 (14시) 민",
+    8
+   ],
+   [
+    "240709 (14시) 민",
+    1
+   ]
+  ],
+  "status": "실패"
+ },
+ "2-13": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2024년도 5급 및 7급",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2024년도 5급 및 7급",
+    2
+   ],
+   [
+    "2024년도 5급 및 7급",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-16": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220415 제주혁신성장 ",
+    3
+   ],
+   [
+    "2023년도 공공기관 경영",
+    188
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220415 제주혁신성장 ",
+    3
+   ],
+   [
+    "2023년도 공공기관 경영",
+    188
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-07": {
+  "gold_rank": 1,
+  "alt_rank": 4,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240423 (조간) 공중",
+    5
+   ],
+   [
+    "240423 (조간) 공중",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240423 (조간) 공중",
+    5
+   ],
+   [
+    "240423 (조간) 공중",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-17": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240531 (조간) 본격",
+    5
+   ],
+   [
+    "공공기관 정책 인식도 조사",
+    167
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240531 (조간) 본격",
+    5
+   ],
+   [
+    "240531 (조간) 본격",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-07": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2023_부산광역시_동래구",
+    209
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2023_부산광역시_동래구",
+    209
+   ],
+   [
+    "청탁금지법 주요결정례집20",
+    115
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "new-07": {
+  "gold_rank": 1,
+  "alt_rank": 3,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240530 (조간) 새내",
+    1
+   ],
+   [
+    "240530 (조간) 새내",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240530 (조간) 새내",
+    1
+   ],
+   [
+    "240530 (조간) 새내",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-02": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "221110 공공기관 안전",
+    3
+   ],
+   [
+    "221110 공공기관 안전",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "221110 공공기관 안전",
+    3
+   ],
+   [
+    "221110 공공기관 안전",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-03": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240709 (14시) 민",
+    1
+   ],
+   [
+    "240709 (14시) 민",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240709 (14시) 민",
+    1
+   ],
+   [
+    "240709 (14시) 민",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-04": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220123_채용정보박람회",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220123_채용정보박람회",
+    1
+   ],
+   [
+    "220123_채용정보박람회",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-05": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240508 (조간) 지역",
+    2
+   ],
+   [
+    "240508 (조간) 지역",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240508 (조간) 지역",
+    2
+   ],
+   [
+    "240508 (조간) 지역",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-06": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240627 (11시35분",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240627 (11시35분",
+    1
+   ],
+   [
+    "240524(석간) 주한 ",
+    1
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "1-07": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "10문10답.pdf",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "10문10답.pdf",
+    2
+   ],
+   [
+    "221213 공운법 시행령",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "1-08": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240829 (조간) 20",
+    1
+   ],
+   [
+    "240829 (조간) 20",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240829 (조간) 20",
+    1
+   ],
+   [
+    "240829 (조간) 20",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-09": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240104 공공기관 채용",
+    3
+   ],
+   [
+    "240104 공공기관 채용",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240104 공공기관 채용",
+    3
+   ],
+   [
+    "240104 공공기관 채용",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-10": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240620 (민생토론회)",
+    13
+   ],
+   [
+    "240620 (민생토론회)",
+    12
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240620 (민생토론회)",
+    13
+   ],
+   [
+    "240620 (민생토론회)",
+    12
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-12": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240628 (10시 30",
+    1
+   ],
+   [
+    "240628 (10시 30",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240628 (10시 30",
+    1
+   ],
+   [
+    "240628 (10시 30",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-13": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240521 (석간) 20",
+    3
+   ],
+   [
+    "240625 (9시) 인·",
+    9
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240521 (석간) 20",
+    3
+   ],
+   [
+    "240521 (석간) 20",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-14": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240718 (12시) 인",
+    9
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240718 (12시) 인",
+    9
+   ],
+   [
+    "240829 (조간) 60",
+    9
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-15": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240719 (16시) 국",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240719 (16시) 국",
+    4
+   ],
+   [
+    "240719 (16시) 국",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-16": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240625 (9시) 인·",
+    8
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240625 (9시) 인·",
+    8
+   ],
+   [
+    "240625 (9시) 인·",
+    7
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-17": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240607 (조간) 한국",
+    3
+   ],
+   [
+    "240607 (조간) 한국",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240607 (조간) 한국",
+    3
+   ],
+   [
+    "240607 (조간) 한국",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-18": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "230104_시설장비 통합",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "230104_시설장비 통합",
+    3
+   ],
+   [
+    "240423 (조간) 지역",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-19": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240625 (조간) 19",
+    5
+   ],
+   [
+    "공공기관 정책 인식도 조사",
+    167
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240625 (조간) 19",
+    5
+   ],
+   [
+    "공공기관 정책 인식도 조사",
+    167
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "1-20": {
+  "gold_rank": 3,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240513 (조간) 빈집",
+    1
+   ],
+   [
+    "240513 (조간) 빈집",
+    4
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240513 (조간) 빈집",
+    1
+   ],
+   [
+    "240513 (조간) 빈집",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-01": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220302 제1차(2월)",
+    1
+   ],
+   [
+    "공공기관 정책 인식도 조사",
+    167
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220302 제1차(2월)",
+    1
+   ],
+   [
+    "220302 제1차(2월)",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "2-02": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240502 (조간) 20",
+    1
+   ],
+   [
+    "240502 (조간) 20",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240502 (조간) 20",
+    1
+   ],
+   [
+    "240502 (조간) 20",
+    4
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "2-03": {
+  "gold_rank": 5,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240626 (석간) 청년",
+    1
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240626 (석간) 청년",
+    1
+   ],
+   [
+    "240626 (석간) 청년",
+    10
+   ]
+  ],
+  "status": "실패"
+ },
+ "2-04": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "231228 공공기관의 시",
+    1
+   ],
+   [
+    "231228 공공기관의 시",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "231228 공공기관의 시",
+    1
+   ],
+   [
+    "231228 공공기관의 시",
+    3
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "2-05": {
+  "gold_rank": null,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2023년 국가성평등보고서",
+    9
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2023년 국가성평등보고서",
+    9
+   ],
+   [
+    "2023년 국가성평등보고서",
+    151
+   ]
+  ],
+  "status": "실패"
+ },
+ "2-06": {
+  "gold_rank": 3,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240619 (보도자료) ",
+    6
+   ],
+   [
+    "2023년도 공공기관 경영",
+    72
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240619 (보도자료) ",
+    6
+   ],
+   [
+    "220620 (보도자료) ",
+    5
+   ]
+  ],
+  "status": "실패"
+ },
+ "2-08": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240715 (즉시) 풍수",
+    4
+   ],
+   [
+    "221005 QA_경영평가",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240715 (즉시) 풍수",
+    4
+   ],
+   [
+    "240715 (즉시) 풍수",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-09": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "1. (보도자료) 2208",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "1. (보도자료) 2208",
+    4
+   ],
+   [
+    "2. (별첨) 220831",
+    6
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-10": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240507 (조간) 어린",
+    6
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240507 (조간) 어린",
+    6
+   ],
+   [
+    "240507 (조간) 어린",
+    3
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "2-11": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "10문10답.pdf",
+    2
+   ],
+   [
+    "10문10답.pdf",
+    7
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "10문10답.pdf",
+    2
+   ],
+   [
+    "10문10답.pdf",
+    7
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-12": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240703 (조간) 산재",
+    1
+   ],
+   [
+    "240703 (조간) 산재",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240703 (조간) 산재",
+    1
+   ],
+   [
+    "240703 (조간) 산재",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-14": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240725 (14시) 주",
+    1
+   ],
+   [
+    "240725 (14시) 주",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240725 (14시) 주",
+    1
+   ],
+   [
+    "240725 (14시) 주",
+    3
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "2-15": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240718 (12시) 인",
+    8
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240718 (12시) 인",
+    8
+   ],
+   [
+    "240718 (12시) 인",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-18": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2016년 조정사례집.pd",
+    8
+   ],
+   [
+    "2016년 조정사례집.pd",
+    7
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2016년 조정사례집.pd",
+    8
+   ],
+   [
+    "2016년 조정사례집.pd",
+    7
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-19": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240426 (14시) 국",
+    2
+   ],
+   [
+    "240426 (14시) 국",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240426 (14시) 국",
+    2
+   ],
+   [
+    "240426 (14시) 국",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "2-20": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240508 (석간) 새마",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240508 (석간) 새마",
+    3
+   ],
+   [
+    "240508 (석간) 새마",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-01": {
+  "gold_rank": null,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240423 (조간) 공중",
+    6
+   ],
+   [
+    "240423 (조간) 공중",
+    1
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240423 (조간) 공중",
+    6
+   ],
+   [
+    "240423 (조간) 공중",
+    1
+   ]
+  ],
+  "status": "실패"
+ },
+ "3-02": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240826 (조간) 재난",
+    1
+   ],
+   [
+    "240826 (조간) 재난",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240826 (조간) 재난",
+    1
+   ],
+   [
+    "240826 (조간) 재난",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-03": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240624 (조간) 스마",
+    1
+   ],
+   [
+    "240624 (조간) 스마",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240624 (조간) 스마",
+    1
+   ],
+   [
+    "240624 (조간) 스마",
+    4
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "3-04": {
+  "gold_rank": null,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240531 (14시) 이",
+    3
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240531 (14시) 이",
+    3
+   ],
+   [
+    "240531 (14시) 이",
+    2
+   ]
+  ],
+  "status": "실패"
+ },
+ "3-05": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240507 (조간) 악성",
+    4
+   ],
+   [
+    "240426 (14시) 국",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240507 (조간) 악성",
+    4
+   ],
+   [
+    "240507 (조간) 악성",
+    3
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "3-06": {
+  "gold_rank": null,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2023년도 공공기관 경영",
+    17
+   ],
+   [
+    "2023년도 공공기관 경영",
+    14
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2023년도 공공기관 경영",
+    17
+   ],
+   [
+    "공공기관 관리체계 개편방안",
+    7
+   ]
+  ],
+  "status": "실패"
+ },
+ "3-10": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240508 (석간) 새마",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240508 (석간) 새마",
+    4
+   ],
+   [
+    "240508 (석간) 새마",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-13": {
+  "gold_rank": 5,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240508 (조간) 지역",
+    2
+   ],
+   [
+    "240508 (조간) 지역",
+    3
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240508 (조간) 지역",
+    2
+   ],
+   [
+    "240508 (조간) 지역",
+    1
+   ]
+  ],
+  "status": "실패"
+ },
+ "3-14": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240601 (조간) ‘의",
+    1
+   ],
+   [
+    "240601 (조간) ‘의",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240601 (조간) ‘의",
+    1
+   ],
+   [
+    "240601 (조간) ‘의",
+    3
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "3-15": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2. ★(230411)_공",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2. ★(230411)_공",
+    2
+   ],
+   [
+    "2. ★(230411)_공",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-16": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "230330-(보도자료) ",
+    1
+   ],
+   [
+    "230330-(보도자료) ",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "230330-(보도자료) ",
+    1
+   ],
+   [
+    "230330-(보도자료) ",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-17": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220302 제1차(2월)",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220302 제1차(2월)",
+    3
+   ],
+   [
+    "220302 제1차(2월)",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-18": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "231228 공공기관의 시",
+    2
+   ],
+   [
+    "231228 공공기관의 시",
+    5
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "231228 공공기관의 시",
+    2
+   ],
+   [
+    "231228 공공기관의 시",
+    5
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "3-19": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "230104_시설장비 통합",
+    2
+   ],
+   [
+    "230104_시설장비 통합",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "230104_시설장비 통합",
+    2
+   ],
+   [
+    "230104_시설장비 통합",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-01": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "231228 공공기관의 시",
+    3
+   ],
+   [
+    "231228 공공기관의 시",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "231228 공공기관의 시",
+    3
+   ],
+   [
+    "231228 공공기관의 시",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-02": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240826 (조간) 재난",
+    1
+   ],
+   [
+    "240826 (조간) 재난",
+    5
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240826 (조간) 재난",
+    1
+   ],
+   [
+    "240826 (조간) 재난",
+    5
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-03": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "1. (보도자료) 2208",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "1. (보도자료) 2208",
+    3
+   ],
+   [
+    "1. (보도자료) 2208",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-04": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240620 (민생토론회)",
+    30
+   ],
+   [
+    "240620 (민생토론회)",
+    45
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240620 (민생토론회)",
+    30
+   ],
+   [
+    "240620 (민생토론회)",
+    45
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-05": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240604 (석간) 인구",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240604 (석간) 인구",
+    1
+   ],
+   [
+    "240604 (석간) 인구",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "4-06": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240507 (조간) 악성",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240507 (조간) 악성",
+    2
+   ],
+   [
+    "240507 (조간) 악성",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-07": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240426 (석간) 기름",
+    3
+   ],
+   [
+    "240426 (석간) 기름",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240426 (석간) 기름",
+    3
+   ],
+   [
+    "240426 (석간) 기름",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-08": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240507 (조간) 악성",
+    2
+   ],
+   [
+    "240426 (14시) 국",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240507 (조간) 악성",
+    2
+   ],
+   [
+    "240507 (조간) 악성",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-09": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2023_부산광역시_동래구",
+    237
+   ],
+   [
+    "2023_부산광역시_동래구",
+    242
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2023_부산광역시_동래구",
+    237
+   ],
+   [
+    "2023_부산광역시_동래구",
+    242
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-10": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240829 (조간) 60",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240829 (조간) 60",
+    3
+   ],
+   [
+    "240829 (조간) 60",
+    8
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-11": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240508 (석간) 새마",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240508 (석간) 새마",
+    4
+   ],
+   [
+    "240508 (석간) 새마",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-12": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240719 (16시) 국",
+    1
+   ],
+   [
+    "240719 (16시) 국",
+    5
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240719 (16시) 국",
+    1
+   ],
+   [
+    "240829 (조간) 60",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-13": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240710 (10시 20",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240710 (10시 20",
+    2
+   ],
+   [
+    "240621(석간) 국민의",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-14": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240521 (석간) 20",
+    1
+   ],
+   [
+    "2023년 지방자치단체 재",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240521 (석간) 20",
+    1
+   ],
+   [
+    "240521 (석간) 20",
+    4
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "4-15": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240717 (14시) 인",
+    1
+   ],
+   [
+    "240717 (14시) 인",
+    8
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240717 (14시) 인",
+    1
+   ],
+   [
+    "240717 (14시) 인",
+    5
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-16": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2024년도 5급 및 7급",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2024년도 5급 및 7급",
+    1
+   ],
+   [
+    "2024년도 5급 및 7급",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-17": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240510 (06시) 8",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240510 (06시) 8",
+    2
+   ],
+   [
+    "240510 (06시) 8",
+    8
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-18": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2. ★(230411)_공",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2. ★(230411)_공",
+    2
+   ],
+   [
+    "2. ★(230411)_공",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-19": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240625 (조간) 19",
+    5
+   ],
+   [
+    "240625 (조간) 19",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240625 (조간) 19",
+    5
+   ],
+   [
+    "240625 (조간) 19",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "4-20": {
+  "gold_rank": 1,
+  "alt_rank": 2,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240624 (조간) 스마",
+    4
+   ],
+   [
+    "2023년도 공공기관 경영",
+    726
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": true,
+  "used_pages_3712": [
+   [
+    "240624 (조간) 스마",
+    4
+   ],
+   [
+    "240624 (조간) 스마",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-01": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240530(보도참고자료)",
+    7
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240530(보도참고자료)",
+    7
+   ],
+   [
+    "240531 (조간) 본격",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-02": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240530 (조간) 새내",
+    1
+   ],
+   [
+    "240530 (조간) 새내",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240530 (조간) 새내",
+    1
+   ],
+   [
+    "240530 (조간) 새내",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-03": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "221219 23년 예산운",
+    3
+   ],
+   [
+    "220729 (보도자료 별",
+    12
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "221219 23년 예산운",
+    3
+   ],
+   [
+    "2023년도 공공기관 경영",
+    36
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-04": {
+  "gold_rank": 4,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240513 (조간) 빈집",
+    1
+   ],
+   [
+    "240513 (조간) 빈집",
+    5
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240513 (조간) 빈집",
+    1
+   ],
+   [
+    "240513 (조간) 빈집",
+    2
+   ]
+  ],
+  "status": "실패"
+ },
+ "5-05": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "230330-(보도자료) ",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "230330-(보도자료) ",
+    1
+   ],
+   [
+    "230330-(보도자료) ",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "5-06": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240502 (조간) 20",
+    1
+   ],
+   [
+    "240502 (조간) 20",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240502 (조간) 20",
+    1
+   ],
+   [
+    "240502 (조간) 20",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-07": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240426 (14시) 국",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240426 (14시) 국",
+    1
+   ],
+   [
+    "240516 (참고) 20",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-08": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240516 (참고) 20",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240516 (참고) 20",
+    2
+   ],
+   [
+    "240516 (참고) 20",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-09": {
+  "gold_rank": 4,
+  "alt_rank": 1,
+  "in_input_1664": true,
+  "alt_in_input_1664": true,
+  "used_pages_1664": [
+   [
+    "240605 (14시) 지",
+    3
+   ],
+   [
+    "240605 (14시) 지",
+    4
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": true,
+  "used_pages_3712": [
+   [
+    "240605 (14시) 지",
+    3
+   ],
+   [
+    "240605 (14시) 지",
+    5
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-10": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240531 (조간) 본격",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240531 (조간) 본격",
+    1
+   ],
+   [
+    "240530(보도참고자료)",
+    7
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-11": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240521 (조간) 정부",
+    3
+   ],
+   [
+    "240521 (조간) 정부",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240521 (조간) 정부",
+    3
+   ],
+   [
+    "240521 (조간) 정부",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-13": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240521 (석간) 20",
+    3
+   ],
+   [
+    "2023년도 공공기관 경영",
+    641
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240521 (석간) 20",
+    3
+   ],
+   [
+    "240521 (석간) 20",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-14": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240601 (조간) ‘의",
+    5
+   ],
+   [
+    "240601 (조간) ‘의",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240601 (조간) ‘의",
+    5
+   ],
+   [
+    "240601 (조간) ‘의",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-15": {
+  "gold_rank": 3,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240531 (조간) 본격",
+    1
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240531 (조간) 본격",
+    1
+   ],
+   [
+    "240530(보도참고자료)",
+    1
+   ]
+  ],
+  "status": "실패"
+ },
+ "5-12": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240510 (06시) 8",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240510 (06시) 8",
+    2
+   ],
+   [
+    "240510 (06시) 8",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-16": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "10문10답.pdf",
+    3
+   ],
+   [
+    "공공기관 관리체계 개편방안",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "10문10답.pdf",
+    3
+   ],
+   [
+    "220729 보도자료_최종",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-17": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240516 (참고) 20",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240516 (참고) 20",
+    1
+   ],
+   [
+    "240621(석간) 국민의",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-18": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240531 (14시) 이",
+    5
+   ],
+   [
+    "240531 (14시) 이",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240531 (14시) 이",
+    5
+   ],
+   [
+    "240531 (14시) 이",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-19": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "231208 건강보험공단 ",
+    2
+   ],
+   [
+    "10문10답.pdf",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "231208 건강보험공단 ",
+    2
+   ],
+   [
+    "231208 건강보험공단 ",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "5-20": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240426 (14시) 국",
+    2
+   ],
+   [
+    "240426 (14시) 국",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240426 (14시) 국",
+    2
+   ],
+   [
+    "240426 (14시) 국",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-01": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240521 (조간) 정부",
+    3
+   ],
+   [
+    "공공기관 정책 인식도 조사",
+    167
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240521 (조간) 정부",
+    3
+   ],
+   [
+    "공공기관 정책 인식도 조사",
+    163
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-02": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240717 (14시) 인",
+    3
+   ],
+   [
+    "240717 (14시) 인",
+    8
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240717 (14시) 인",
+    3
+   ],
+   [
+    "240717 (14시) 인",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-03": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240530(보도참고자료)",
+    5
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240530(보도참고자료)",
+    5
+   ],
+   [
+    "240718 (12시) 인",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-04": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220302 제1차(2월)",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220302 제1차(2월)",
+    1
+   ],
+   [
+    "230330-(보도자료) ",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-05": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240624 (조간) 스마",
+    2
+   ],
+   [
+    "240624 (조간) 스마",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240624 (조간) 스마",
+    2
+   ],
+   [
+    "240624 (조간) 스마",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-06": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240703 (조간) 산재",
+    2
+   ],
+   [
+    "240703 (조간) 산재",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240703 (조간) 산재",
+    2
+   ],
+   [
+    "240703 (조간) 산재",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-08": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240409 (조간) 국민",
+    3
+   ],
+   [
+    "240409 (조간) 국민",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240409 (조간) 국민",
+    3
+   ],
+   [
+    "240423 (조간) 공중",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-09": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2016년 조정사례집.pd",
+    103
+   ],
+   [
+    "2016년 조정사례집.pd",
+    104
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2016년 조정사례집.pd",
+    103
+   ],
+   [
+    "2016년 조정사례집.pd",
+    104
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-10": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2024년도 5급 및 7급",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2024년도 5급 및 7급",
+    1
+   ],
+   [
+    "2024년도 5급 및 7급",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-07": {
+  "gold_rank": 4,
+  "alt_rank": 5,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240423 (조간) 공중",
+    5
+   ],
+   [
+    "240423 (조간) 공중",
+    4
+   ]
+  ],
+  "in_input_3712": false,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240423 (조간) 공중",
+    5
+   ],
+   [
+    "240423 (조간) 공중",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-11": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220415 제주혁신성장 ",
+    2
+   ],
+   [
+    "2023년도 공공기관 경영",
+    181
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220415 제주혁신성장 ",
+    2
+   ],
+   [
+    "2023년도 공공기관 경영",
+    186
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-12": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240715 (즉시) 풍수",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240715 (즉시) 풍수",
+    3
+   ],
+   [
+    "240715 (즉시) 풍수",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-13": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "221219 23년 예산운",
+    1
+   ],
+   [
+    "2023년도 공공기관 경영",
+    37
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "221219 23년 예산운",
+    1
+   ],
+   [
+    "221219 23년 예산운",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-14": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240628 (참고) 6‧",
+    1
+   ],
+   [
+    "240628 (참고) 6‧",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240628 (참고) 6‧",
+    1
+   ],
+   [
+    "240628 (참고) 6‧",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-15": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "231208 건강보험공단 ",
+    2
+   ],
+   [
+    "2023년도 공공기관 경영",
+    1003
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "231208 건강보험공단 ",
+    2
+   ],
+   [
+    "231208 건강보험공단 ",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-16": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "231208 건강보험공단 ",
+    1
+   ],
+   [
+    "230330-(보도자료) ",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "231208 건강보험공단 ",
+    1
+   ],
+   [
+    "230330-(보도자료) ",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-17": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240715 (즉시) 풍수",
+    4
+   ],
+   [
+    "2016년 조정사례집.pd",
+    18
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240715 (즉시) 풍수",
+    4
+   ],
+   [
+    "240715 (즉시) 풍수",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-18": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240829 (조간) 60",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240829 (조간) 60",
+    2
+   ],
+   [
+    "240829 (조간) 60",
+    7
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "6-19": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240621(석간) 국민의",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240621(석간) 국민의",
+    1
+   ],
+   [
+    "240621(석간) 국민의",
+    3
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "6-20": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240104 공공기관 채용",
+    1
+   ],
+   [
+    "240104 공공기관 채용",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240104 공공기관 채용",
+    1
+   ],
+   [
+    "240104 공공기관 채용",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-01": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240510 (06시) 8",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240510 (06시) 8",
+    3
+   ],
+   [
+    "240510 (06시) 8",
+    8
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-02": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240725 (14시) 주",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240725 (14시) 주",
+    2
+   ],
+   [
+    "240725 (14시) 주",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-03": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240104 공공기관 채용",
+    1
+   ],
+   [
+    "240104 공공기관 채용",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240104 공공기관 채용",
+    1
+   ],
+   [
+    "240104 공공기관 채용",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-04": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220123_채용정보박람회",
+    5
+   ],
+   [
+    "220123_채용정보박람회",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220123_채용정보박람회",
+    5
+   ],
+   [
+    "220123_채용정보박람회",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-06": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240530(보도참고자료)",
+    7
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240530(보도참고자료)",
+    7
+   ],
+   [
+    "240516 (참고) 20",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-07": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2023_부산광역시_동래구",
+    243
+   ],
+   [
+    "2023_부산광역시_동래구",
+    242
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2023_부산광역시_동래구",
+    243
+   ],
+   [
+    "청탁금지법 주요결정례집20",
+    219
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-08": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240829 (조간) 20",
+    1
+   ],
+   [
+    "240829 (조간) 20",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240829 (조간) 20",
+    1
+   ],
+   [
+    "240829 (조간) 20",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-09": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240620 (민생토론회)",
+    5
+   ],
+   [
+    "240620 (민생토론회)",
+    38
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240620 (민생토론회)",
+    5
+   ],
+   [
+    "240620 (민생토론회)",
+    23
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-10": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220123_채용정보박람회",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220123_채용정보박람회",
+    4
+   ],
+   [
+    "2022년도 공공기관 지정",
+    10
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-11": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240516 (참고) 20",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240516 (참고) 20",
+    1
+   ],
+   [
+    "240521 (석간) 20",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-12": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240719 (16시) 국",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240719 (16시) 국",
+    2
+   ],
+   [
+    "240719 (16시) 국",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-13": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "공공기관 관리체계 개편방안",
+    5
+   ],
+   [
+    "공공기관 관리체계 개편방안",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "공공기관 관리체계 개편방안",
+    5
+   ],
+   [
+    "공공기관 관리체계 개편방안",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-14": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240426 (석간) 기름",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240426 (석간) 기름",
+    2
+   ],
+   [
+    "240426 (석간) 기름",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-15": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2. ★(230411)_공",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2. ★(230411)_공",
+    1
+   ],
+   [
+    "2. ★(230411)_공",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-16": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "221110 공공기관 안전",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "221110 공공기관 안전",
+    2
+   ],
+   [
+    "221110 공공기관 안전",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-18": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "220415 제주혁신성장 ",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "220415 제주혁신성장 ",
+    2
+   ],
+   [
+    "2023년+한국자산관리공사",
+    38
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "7-19": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240524(석간) 주한 ",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240524(석간) 주한 ",
+    1
+   ],
+   [
+    "240524(석간) 주한 ",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "7-20": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "221110 공공기관 안전",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "221110 공공기관 안전",
+    2
+   ],
+   [
+    "보도자료.pdf",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-01": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240628 (10시 30",
+    1
+   ],
+   [
+    "240628 (10시 30",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240628 (10시 30",
+    1
+   ],
+   [
+    "240628 (10시 30",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "8-04": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240508 (조간) 지역",
+    2
+   ],
+   [
+    "240508 (조간) 지역",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240508 (조간) 지역",
+    2
+   ],
+   [
+    "240508 (조간) 지역",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-05": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240507 (조간) 어린",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240507 (조간) 어린",
+    3
+   ],
+   [
+    "240507 (조간) 어린",
+    6
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-02": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "221219 23년 예산운",
+    3
+   ],
+   [
+    "231102 중소기업기술마",
+    5
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "221219 23년 예산운",
+    3
+   ],
+   [
+    "231102 중소기업기술마",
+    5
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-03": {
+  "gold_rank": 1,
+  "alt_rank": 3,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240402 (조간) 지방",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240402 (조간) 지방",
+    1
+   ],
+   [
+    "240402 (조간) 지방",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-06": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240621(석간) 국민의",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240621(석간) 국민의",
+    2
+   ],
+   [
+    "240710 (10시 20",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-08": {
+  "gold_rank": 1,
+  "alt_rank": 2,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240507 (조간) 어린",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": true,
+  "used_pages_3712": [
+   [
+    "240507 (조간) 어린",
+    3
+   ],
+   [
+    "240507 (조간) 어린",
+    6
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-09": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240703 (조간) 산재",
+    2
+   ],
+   [
+    "240703 (조간) 산재",
+    3
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240703 (조간) 산재",
+    2
+   ],
+   [
+    "240703 (조간) 산재",
+    1
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-10": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240829 (조간) 20",
+    2
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240829 (조간) 20",
+    2
+   ],
+   [
+    "240619 (보도자료) ",
+    6
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-11": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240829 (조간) 60",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240829 (조간) 60",
+    1
+   ],
+   [
+    "240829 (조간) 60",
+    4
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-12": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240524(석간) 주한 ",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240524(석간) 주한 ",
+    1
+   ],
+   [
+    "240524(석간) 주한 ",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "8-13": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240625 (9시) 인·",
+    8
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240625 (9시) 인·",
+    8
+   ],
+   [
+    "240625 (9시) 인·",
+    7
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-14": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240607 (조간) 한국",
+    1
+   ],
+   [
+    "240607 (조간) 한국",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240607 (조간) 한국",
+    1
+   ],
+   [
+    "240607 (조간) 한국",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "8-16": {
+  "gold_rank": 2,
+  "alt_rank": null,
+  "in_input_1664": false,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240409 (조간) 국민",
+    1
+   ],
+   [
+    "240409 (조간) 국민",
+    4
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240409 (조간) 국민",
+    1
+   ],
+   [
+    "240409 (조간) 국민",
+    2
+   ]
+  ],
+  "status": "3,712에서만 통과"
+ },
+ "new-01": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2016년 조정사례집.pd",
+    81
+   ],
+   [
+    "2016년 조정사례집.pd",
+    82
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2016년 조정사례집.pd",
+    81
+   ],
+   [
+    "2016년 조정사례집.pd",
+    82
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "new-02": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240725 (14시) 주",
+    4
+   ],
+   [
+    "240725 (14시) 주",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240725 (14시) 주",
+    4
+   ],
+   [
+    "240725 (14시) 주",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "new-03": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240717 (14시) 인",
+    3
+   ],
+   [
+    "240717 (14시) 인",
+    9
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240717 (14시) 인",
+    3
+   ],
+   [
+    "240717 (14시) 인",
+    9
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "new-04": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "2023년 국가성평등보고서",
+    181
+   ],
+   [
+    "2023년 국가성평등보고서",
+    26
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "2023년 국가성평등보고서",
+    181
+   ],
+   [
+    "2023년 국가성평등보고서",
+    26
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "new-05": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240625 (조간) 19",
+    2
+   ],
+   [
+    "240625 (조간) 19",
+    8
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240625 (조간) 19",
+    2
+   ],
+   [
+    "240625 (조간) 19",
+    3
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ },
+ "new-06": {
+  "gold_rank": 1,
+  "alt_rank": null,
+  "in_input_1664": true,
+  "alt_in_input_1664": false,
+  "used_pages_1664": [
+   [
+    "240621(석간) 국민의",
+    1
+   ]
+  ],
+  "in_input_3712": true,
+  "alt_in_input_3712": false,
+  "used_pages_3712": [
+   [
+    "240621(석간) 국민의",
+    1
+   ],
+   [
+    "240524(석간) 주한 ",
+    2
+   ]
+  ],
+  "status": "통과(1,664·3,712)"
+ }
+}
